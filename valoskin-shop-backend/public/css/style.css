@@ -141,3 +141,19 @@ footer {
 .search-form button:hover {
     background-color: #fa5764;
 }
+
+.error-msg {
+    color: #ff6b6b;
+    background-color: rgba(255, 70, 85, 0.1);
+    border: 1px solid #ff4655;
+    border-radius: 4px;
+    padding: 10px 15px;
+    max-width: 600px;
+    margin-bottom: 15px;
+}
+
+.no-results {
+    color: #aaa;
+    margin-top: 20px;
+    font-size: 16px;
+}

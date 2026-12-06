@@ -20,6 +20,7 @@
         <div class="welcome-box">
             <h1>WEB700 Project Part 2 - Express Backend</h1>
             <p>Welcome to ValoSkin Shop Backend API and Storefront! Browse, search, and inspect Valorant weapon skins.</p>
+            <p><%= total %> skins loaded from the local dataset.</p>
             <p>Developed by <strong>Yasmin & Sophia</strong> for WEB700 Web Programming.</p>
         </div>
 
@@ -27,10 +28,10 @@
             <h2>Available Project Routes</h2>
             <div class="route-card"><span class="badge html">HTML</span> <a href="/"><code>GET /</code></a> - Home landing page</div>
             <div class="route-card"><span class="badge html">HTML</span> <a href="/skins"><code>GET /skins</code></a> - EJS catalog view displaying skins</div>
-            <div class="route-card"><span class="badge html">HTML</span> <a href="/search"><code>GET /search</code> & <code>POST /search</code></a> - Search form & results</div>
+            <div class="route-card"><span class="badge html">HTML</span> <a href="/search"><code>GET /search</code> & <code>POST /search</code></a> - Search form (POST, validated) & results</div>
             <div class="route-card"><span class="badge json">JSON</span> <a href="/api/skins"><code>GET /api/skins</code></a> - Returns all skins as JSON</div>
             <div class="route-card"><span class="badge json">JSON</span> <a href="/api/search?keyword=vandal"><code>GET /api/search?keyword=vandal</code></a> - Search skins via API</div>
-            <div class="route-card"><span class="badge json">JSON</span> <a href="/api/skins/PASTE-ID-HERE"><code>GET /api/skins/:id</code></a> - Returns single skin by ID</div>
+            <div class="route-card"><span class="badge json">JSON</span> <a href="/api/skins/skin-001"><code>GET /api/skins/:id</code></a> - Returns single skin by ID</div>
         </section>
     </main>
 

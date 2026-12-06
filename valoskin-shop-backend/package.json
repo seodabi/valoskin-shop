@@ -4,7 +4,8 @@
   "description": "ValoSkin Shop - Express Backend Application for WEB700 Project Part 2",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "build-data": "node scripts/buildDataset.js"
   },
   "dependencies": {
     "express": "^4.18.2",

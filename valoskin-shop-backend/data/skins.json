@@ -1,178 +1,3579 @@
 [
   {
     "id": "skin-001",
-    "name": "Prime Vandal",
-    "weapon": "Vandal",
-    "category": "Rifle",
-    "tier": "Exclusive",
-    "collection": "Prime",
-    "image": "https://media.valorant-api.com/weaponskins/44d4043f-4baa-13a4-a735-40b462e0cd57/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["vandal", "prime", "exclusive", "popular"]
+    "uuid": "4e459b3b-4dab-934f-1d77-bdbe75b6fcca",
+    "name": "9 Lives Ares",
+    "weapon": "Ares",
+    "category": "Heavy",
+    "tier": "Select",
+    "collection": "9 Lives",
+    "image": "https://media.valorant-api.com/weaponskins/4e459b3b-4dab-934f-1d77-bdbe75b6fcca/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "ares",
+      "9 lives",
+      "select",
+      "heavy"
+    ]
   },
   {
     "id": "skin-002",
-    "name": "Reaver Vandal",
-    "weapon": "Vandal",
-    "category": "Rifle",
-    "tier": "Premium",
-    "collection": "Reaver",
-    "image": "https://media.valorant-api.com/weaponskins/10777558-4e89-13e0-3e28-3e911eb31a89/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["vandal", "reaver", "premium", "dark"]
+    "uuid": "398ef7c2-4055-980e-a8b4-669ca8bc5084",
+    "name": "Divine Swine Ares",
+    "weapon": "Ares",
+    "category": "Heavy",
+    "tier": "Select",
+    "collection": "Divine Swine",
+    "image": "https://media.valorant-api.com/weaponskins/398ef7c2-4055-980e-a8b4-669ca8bc5084/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "ares",
+      "divine swine",
+      "select",
+      "heavy"
+    ]
   },
   {
     "id": "skin-003",
+    "uuid": "175393f4-4e60-7403-4a4d-95818f6cc007",
+    "name": "Hi-DR0 Ares",
+    "weapon": "Ares",
+    "category": "Heavy",
+    "tier": "Deluxe",
+    "collection": "Hi-DR0",
+    "image": "https://media.valorant-api.com/weaponskins/175393f4-4e60-7403-4a4d-95818f6cc007/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "ares",
+      "hi-dr0",
+      "deluxe",
+      "heavy"
+    ]
+  },
+  {
+    "id": "skin-004",
+    "uuid": "cd8eb70d-443c-d9fd-48cd-98bace9d5132",
+    "name": "Minima Ares",
+    "weapon": "Ares",
+    "category": "Heavy",
+    "tier": "Deluxe",
+    "collection": "Minima",
+    "image": "https://media.valorant-api.com/weaponskins/cd8eb70d-443c-d9fd-48cd-98bace9d5132/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "ares",
+      "minima",
+      "deluxe",
+      "heavy"
+    ]
+  },
+  {
+    "id": "skin-005",
+    "uuid": "ff555802-4633-0c8b-93f8-b8887666e3ad",
+    "name": "POLYfrog Ares",
+    "weapon": "Ares",
+    "category": "Heavy",
+    "tier": "Select",
+    "collection": "POLYfrog",
+    "image": "https://media.valorant-api.com/weaponskins/ff555802-4633-0c8b-93f8-b8887666e3ad/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "ares",
+      "polyfrog",
+      "select",
+      "heavy"
+    ]
+  },
+  {
+    "id": "skin-006",
+    "uuid": "e901bdeb-405f-d06c-0733-6783274d85b0",
+    "name": "Singularity Ares",
+    "weapon": "Ares",
+    "category": "Heavy",
+    "tier": "Exclusive",
+    "collection": "Singularity",
+    "image": "https://media.valorant-api.com/weaponskins/e901bdeb-405f-d06c-0733-6783274d85b0/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "ares",
+      "singularity",
+      "exclusive",
+      "heavy"
+    ]
+  },
+  {
+    "id": "skin-007",
+    "uuid": "f3333480-459f-cc15-da7a-34869a8fc9df",
+    "name": "Aeris Bandit",
+    "weapon": "Bandit",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "Aeris",
+    "image": "https://media.valorant-api.com/weaponskins/f3333480-459f-cc15-da7a-34869a8fc9df/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "bandit",
+      "aeris",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-008",
+    "uuid": "4151bc9a-4a12-20a7-086d-959b338011d9",
+    "name": "Solarium Bandit",
+    "weapon": "Bandit",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "Solarium",
+    "image": "https://media.valorant-api.com/weaponskins/4151bc9a-4a12-20a7-086d-959b338011d9/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bandit",
+      "solarium",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-009",
+    "uuid": "b90cbe0f-4339-ccc2-8069-15bb585bd5c9",
+    "name": "Bulletbox Bucky",
+    "weapon": "Bucky",
+    "category": "Shotgun",
+    "tier": "Select",
+    "collection": "Bulletbox",
+    "image": "https://media.valorant-api.com/weaponskins/b90cbe0f-4339-ccc2-8069-15bb585bd5c9/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bucky",
+      "bulletbox",
+      "select",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-010",
+    "uuid": "d493bec2-4e3f-19cd-8363-b1921489413c",
+    "name": "Horizon Bucky",
+    "weapon": "Bucky",
+    "category": "Shotgun",
+    "tier": "Deluxe",
+    "collection": "Horizon",
+    "image": "https://media.valorant-api.com/weaponskins/d493bec2-4e3f-19cd-8363-b1921489413c/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bucky",
+      "horizon",
+      "deluxe",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-011",
+    "uuid": "8f26c1e0-46b7-72d2-8307-11b03f3332f2",
+    "name": "Monarch Bucky",
+    "weapon": "Bucky",
+    "category": "Shotgun",
+    "tier": "Select",
+    "collection": "Monarch",
+    "image": "https://media.valorant-api.com/weaponskins/8f26c1e0-46b7-72d2-8307-11b03f3332f2/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bucky",
+      "monarch",
+      "select",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-012",
+    "uuid": "a6b07d50-4731-2775-042e-a896cb51bf13",
+    "name": "Prism II Bucky",
+    "weapon": "Bucky",
+    "category": "Shotgun",
+    "tier": "Select",
+    "collection": "Prism II",
+    "image": "https://media.valorant-api.com/weaponskins/a6b07d50-4731-2775-042e-a896cb51bf13/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bucky",
+      "prism ii",
+      "select",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-013",
+    "uuid": "bc0478c8-4b7a-b6f6-eb1e-95bab0485435",
+    "name": "Stormborne Bucky",
+    "weapon": "Bucky",
+    "category": "Shotgun",
+    "tier": "Select",
+    "collection": "Stormborne",
+    "image": "https://media.valorant-api.com/weaponskins/bc0478c8-4b7a-b6f6-eb1e-95bab0485435/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bucky",
+      "stormborne",
+      "select",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-014",
+    "uuid": "26d0c312-46c2-1912-302a-b7b8f62640ca",
+    "name": "Araxys Bulldog",
+    "weapon": "Bulldog",
+    "category": "Rifle",
+    "tier": "Exclusive",
+    "collection": "Araxys",
+    "image": "https://media.valorant-api.com/weaponskins/26d0c312-46c2-1912-302a-b7b8f62640ca/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "bulldog",
+      "araxys",
+      "exclusive",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-015",
+    "uuid": "57bfa350-4f93-e82a-714c-d2a01853b587",
+    "name": "Combat Crafts Bulldog",
+    "weapon": "Bulldog",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Combat Crafts",
+    "image": "https://media.valorant-api.com/weaponskins/57bfa350-4f93-e82a-714c-d2a01853b587/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 2
+    },
+    "tags": [
+      "bulldog",
+      "combat crafts",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-016",
+    "uuid": "3f8be578-4e47-8afd-1e6c-cb9bb326e8b5",
+    "name": "Endeavour Bulldog",
+    "weapon": "Bulldog",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": "Endeavour",
+    "image": "https://media.valorant-api.com/weaponskins/3f8be578-4e47-8afd-1e6c-cb9bb326e8b5/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bulldog",
+      "endeavour",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-017",
+    "uuid": "e931dcc8-48d4-f895-48b1-199ec573625b",
+    "name": "Horizon Bulldog",
+    "weapon": "Bulldog",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Horizon",
+    "image": "https://media.valorant-api.com/weaponskins/e931dcc8-48d4-f895-48b1-199ec573625b/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bulldog",
+      "horizon",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-018",
+    "uuid": "8c7238c8-4161-a5ac-69f2-129f8a4ce5fa",
+    "name": "NO LIMITS Bulldog",
+    "weapon": "Bulldog",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "NO LIMITS",
+    "image": "https://media.valorant-api.com/weaponskins/8c7238c8-4161-a5ac-69f2-129f8a4ce5fa/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bulldog",
+      "no limits",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-019",
+    "uuid": "fbf8ca06-41c9-6293-24cc-b6b292db5cf7",
+    "name": "Premiere Collision Bulldog",
+    "weapon": "Bulldog",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": "Premiere Collision",
+    "image": "https://media.valorant-api.com/weaponskins/fbf8ca06-41c9-6293-24cc-b6b292db5cf7/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bulldog",
+      "premiere collision",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-020",
+    "uuid": "23399beb-4828-0d03-ae24-aaa62b08f796",
+    "name": "Rush Bulldog",
+    "weapon": "Bulldog",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": "Rush",
+    "image": "https://media.valorant-api.com/weaponskins/23399beb-4828-0d03-ae24-aaa62b08f796/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bulldog",
+      "rush",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-021",
+    "uuid": "b778fd63-4e21-b400-db3b-d1807e3f4edb",
+    "name": "Transition Bulldog",
+    "weapon": "Bulldog",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Transition",
+    "image": "https://media.valorant-api.com/weaponskins/b778fd63-4e21-b400-db3b-d1807e3f4edb/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "bulldog",
+      "transition",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-022",
+    "uuid": "6b6a219d-490a-45f1-1e5c-40bbf3df5f28",
+    "name": "Avalanche Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "Avalanche",
+    "image": "https://media.valorant-api.com/weaponskins/6b6a219d-490a-45f1-1e5c-40bbf3df5f28/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "classic",
+      "avalanche",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-023",
+    "uuid": "2136523c-4847-30e8-2e19-b381be7afac4",
+    "name": "Dolmir's Revenge Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "Dolmir's Revenge",
+    "image": "https://media.valorant-api.com/weaponskins/2136523c-4847-30e8-2e19-b381be7afac4/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "classic",
+      "dolmir's revenge",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-024",
+    "uuid": "1180c78d-4b0d-491e-efdc-cfa5d948fa27",
+    "name": "Goldwing Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Select",
+    "collection": "Goldwing",
+    "image": "https://media.valorant-api.com/weaponskins/1180c78d-4b0d-491e-efdc-cfa5d948fa27/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "classic",
+      "goldwing",
+      "select",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-025",
+    "uuid": "be7cf362-4993-b9e4-9ba9-cdac6c99b8e4",
+    "name": "Kohaku & Matsuba Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "Kohaku & Matsuba",
+    "image": "https://media.valorant-api.com/weaponskins/be7cf362-4993-b9e4-9ba9-cdac6c99b8e4/displayicon.png",
+    "details": {
+      "chromasCount": 2,
+      "levelsCount": 1
+    },
+    "tags": [
+      "classic",
+      "kohaku & matsuba",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-026",
+    "uuid": "a95d08be-4e56-1189-801b-d9aa4efe32fa",
+    "name": "Radiant Crisis 001 Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Premium",
+    "collection": "Radiant Crisis 001",
+    "image": "https://media.valorant-api.com/weaponskins/a95d08be-4e56-1189-801b-d9aa4efe32fa/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "radiant crisis 001",
+      "premium",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-027",
+    "uuid": "22fdc42d-4ad6-2bec-8033-8a8bdf178826",
+    "name": "Smite Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Select",
+    "collection": "Smite",
+    "image": "https://media.valorant-api.com/weaponskins/22fdc42d-4ad6-2bec-8033-8a8bdf178826/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "classic",
+      "smite",
+      "select",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-028",
+    "uuid": "960fa9ae-4f42-9601-c722-a797a90ec122",
+    "name": "Superset Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Select",
+    "collection": "Superset",
+    "image": "https://media.valorant-api.com/weaponskins/960fa9ae-4f42-9601-c722-a797a90ec122/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "classic",
+      "superset",
+      "select",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-029",
+    "uuid": "b06e13ff-4f19-c750-ffcd-8084dfc3bbf5",
+    "name": "VALORANT GO! Vol. 2 Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Premium",
+    "collection": "VALORANT GO! Vol. 2",
+    "image": "https://media.valorant-api.com/weaponskins/b06e13ff-4f19-c750-ffcd-8084dfc3bbf5/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "classic",
+      "valorant go! vol. 2",
+      "premium",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-030",
+    "uuid": "7ef0e069-4786-1954-32d8-50ad393be96b",
+    "name": "VCT x DRG Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x DRG",
+    "image": "https://media.valorant-api.com/weaponskins/7ef0e069-4786-1954-32d8-50ad393be96b/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x drg",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-031",
+    "uuid": "f04917ec-4104-7127-dd82-00bea157662b",
+    "name": "VCT x G2 Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x G2",
+    "image": "https://media.valorant-api.com/weaponskins/f04917ec-4104-7127-dd82-00bea157662b/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x g2",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-032",
+    "uuid": "bd1f700a-443c-0cd9-4647-47bcda8bf42b",
+    "name": "VCT x LEV Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x LEV",
+    "image": "https://media.valorant-api.com/weaponskins/bd1f700a-443c-0cd9-4647-47bcda8bf42b/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x lev",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-033",
+    "uuid": "920bee4d-4a1f-55f1-e879-c5925b6a2e06",
+    "name": "VCT x RRQ Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x RRQ",
+    "image": "https://media.valorant-api.com/weaponskins/920bee4d-4a1f-55f1-e879-c5925b6a2e06/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x rrq",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-034",
+    "uuid": "53f1d218-40df-272a-b05a-c3aac215f5a7",
+    "name": "VCT x TLN Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x TLN",
+    "image": "https://media.valorant-api.com/weaponskins/53f1d218-40df-272a-b05a-c3aac215f5a7/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x tln",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-035",
+    "uuid": "b9642eeb-4e68-44c8-e28a-09a104077e9d",
+    "name": "VCT25 x AG Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x AG",
+    "image": "https://media.valorant-api.com/weaponskins/b9642eeb-4e68-44c8-e28a-09a104077e9d/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x ag",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-036",
+    "uuid": "2dc87174-4317-0be8-259e-5f8c6f96b718",
+    "name": "VCT25 x DRX Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x DRX",
+    "image": "https://media.valorant-api.com/weaponskins/2dc87174-4317-0be8-259e-5f8c6f96b718/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x drx",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-037",
+    "uuid": "73bf535e-450d-de69-25fa-c7bf195c093a",
+    "name": "VCT25 x GE Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x GE",
+    "image": "https://media.valorant-api.com/weaponskins/73bf535e-450d-de69-25fa-c7bf195c093a/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x ge",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-038",
+    "uuid": "8f4b89d1-45a8-a008-21e3-0cbe49f50e6b",
+    "name": "VCT25 x LEV Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x LEV",
+    "image": "https://media.valorant-api.com/weaponskins/8f4b89d1-45a8-a008-21e3-0cbe49f50e6b/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x lev",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-039",
+    "uuid": "f6ef2237-4a98-ed3a-2933-d4937ac744d4",
+    "name": "VCT25 x PRX Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x PRX",
+    "image": "https://media.valorant-api.com/weaponskins/f6ef2237-4a98-ed3a-2933-d4937ac744d4/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x prx",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-040",
+    "uuid": "0158e31c-43b8-d485-cd7f-9e843bbf2522",
+    "name": "VCT25 x TLN Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x TLN",
+    "image": "https://media.valorant-api.com/weaponskins/0158e31c-43b8-d485-cd7f-9e843bbf2522/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x tln",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-041",
+    "uuid": "e4d5454c-43d1-fdd4-3db0-cfb31cfb120c",
+    "name": "VCT26 x AG Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x AG",
+    "image": "https://media.valorant-api.com/weaponskins/e4d5454c-43d1-fdd4-3db0-cfb31cfb120c/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x ag",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-042",
+    "uuid": "e8879b69-4b10-a67c-e7f6-5da69971f426",
+    "name": "VCT26 x EG Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x EG",
+    "image": "https://media.valorant-api.com/weaponskins/e8879b69-4b10-a67c-e7f6-5da69971f426/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x eg",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-043",
+    "uuid": "5814474d-4d92-d1f5-04ce-2f8d23ae2466",
+    "name": "VCT26 x GE Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x GE",
+    "image": "https://media.valorant-api.com/weaponskins/5814474d-4d92-d1f5-04ce-2f8d23ae2466/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x ge",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-044",
+    "uuid": "8d023ac3-442e-cad9-de85-3eb4965d074f",
+    "name": "VCT26 x M8 Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x M8",
+    "image": "https://media.valorant-api.com/weaponskins/8d023ac3-442e-cad9-de85-3eb4965d074f/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x m8",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-045",
+    "uuid": "cb2d0716-4059-03a7-6cdd-4aa160ef9f05",
+    "name": "VCT26 x PRX Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x PRX",
+    "image": "https://media.valorant-api.com/weaponskins/cb2d0716-4059-03a7-6cdd-4aa160ef9f05/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x prx",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-046",
+    "uuid": "285dcd5e-49c5-da61-f4c2-72b7877ad85f",
+    "name": "VCT26 x TS Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "VCT x TS",
+    "image": "https://media.valorant-api.com/weaponskins/285dcd5e-49c5-da61-f4c2-72b7877ad85f/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "classic",
+      "vct x ts",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-047",
+    "uuid": "b20cbd60-43c3-e625-b615-1aaf9d9a79a0",
+    "name": "Yoonseul Classic",
+    "weapon": "Classic",
+    "category": "Sidearm",
+    "tier": "Select",
+    "collection": "Yoonseul",
+    "image": "https://media.valorant-api.com/weaponskins/b20cbd60-43c3-e625-b615-1aaf9d9a79a0/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "classic",
+      "yoonseul",
+      "select",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-048",
+    "uuid": "bb46d680-4e05-bacd-6ecd-11895d2f22e7",
+    "name": "Coalition: Cobra Frenzy",
+    "weapon": "Frenzy",
+    "category": "Sidearm",
+    "tier": "Select",
+    "collection": "Coalition: Cobra",
+    "image": "https://media.valorant-api.com/weaponskins/bb46d680-4e05-bacd-6ecd-11895d2f22e7/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "frenzy",
+      "coalition: cobra",
+      "select",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-049",
+    "uuid": "5596d764-4b62-210b-59db-7982e9d4c23f",
+    "name": "Glitchpop Frenzy",
+    "weapon": "Frenzy",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "Glitchpop",
+    "image": "https://media.valorant-api.com/weaponskins/5596d764-4b62-210b-59db-7982e9d4c23f/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "frenzy",
+      "glitchpop",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-050",
+    "uuid": "906dcda9-477a-6d09-f85d-599ccb86e168",
+    "name": "Ion Frenzy",
+    "weapon": "Frenzy",
+    "category": "Sidearm",
+    "tier": "Premium",
+    "collection": "Ion",
+    "image": "https://media.valorant-api.com/weaponskins/906dcda9-477a-6d09-f85d-599ccb86e168/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "frenzy",
+      "ion",
+      "premium",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-051",
+    "uuid": "a878b90b-4d32-6e85-d49e-82bfba69471f",
+    "name": "Nunca Olvidados Frenzy",
+    "weapon": "Frenzy",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "Nunca Olvidados",
+    "image": "https://media.valorant-api.com/weaponskins/a878b90b-4d32-6e85-d49e-82bfba69471f/displayicon.png",
+    "details": {
+      "chromasCount": 3,
+      "levelsCount": 1
+    },
+    "tags": [
+      "frenzy",
+      "nunca olvidados",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-052",
+    "uuid": "d5ea8ae9-4055-9b65-1f39-ed97372d887a",
+    "name": "RGX 11z Pro Frenzy",
+    "weapon": "Frenzy",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "RGX 11z Pro",
+    "image": "https://media.valorant-api.com/weaponskins/d5ea8ae9-4055-9b65-1f39-ed97372d887a/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 5
+    },
+    "tags": [
+      "frenzy",
+      "rgx 11z pro",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-053",
+    "uuid": "5bb5acb1-44dd-184b-484e-319188ef78eb",
+    "name": "Spitfire Frenzy",
+    "weapon": "Frenzy",
+    "category": "Sidearm",
+    "tier": "Select",
+    "collection": "Phoenix",
+    "image": "https://media.valorant-api.com/weaponskinlevels/468505e6-46e2-af29-3974-5fbbe6bf212f/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "frenzy",
+      "phoenix",
+      "select",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-054",
+    "uuid": "a4b0cd8b-40dc-41e3-646d-d58802b2e310",
+    "name": "Xenohunter Frenzy",
+    "weapon": "Frenzy",
+    "category": "Sidearm",
+    "tier": "Premium",
+    "collection": "Xenohunter",
+    "image": "https://media.valorant-api.com/weaponskins/a4b0cd8b-40dc-41e3-646d-d58802b2e310/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 2
+    },
+    "tags": [
+      "frenzy",
+      "xenohunter",
+      "premium",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-055",
+    "uuid": "153b2b33-4e6c-fb98-42dd-5a9819649dc7",
+    "name": "Cavalier Ghost",
+    "weapon": "Ghost",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "Cavalier",
+    "image": "https://media.valorant-api.com/weaponskins/153b2b33-4e6c-fb98-42dd-5a9819649dc7/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "ghost",
+      "cavalier",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-056",
+    "uuid": "b84df096-4096-e9c4-0869-8e83e7fc5476",
+    "name": "Ego Ghost",
+    "weapon": "Ghost",
+    "category": "Sidearm",
+    "tier": "Premium",
+    "collection": "Ego",
+    "image": "https://media.valorant-api.com/weaponskins/b84df096-4096-e9c4-0869-8e83e7fc5476/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "ghost",
+      "ego",
+      "premium",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-057",
+    "uuid": "53a99777-4d4b-8380-5eed-d1a43793aeb1",
+    "name": "Frequency Ghost",
+    "weapon": "Ghost",
+    "category": "Sidearm",
+    "tier": "Select",
+    "collection": "Frequency",
+    "image": "https://media.valorant-api.com/weaponskins/53a99777-4d4b-8380-5eed-d1a43793aeb1/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "ghost",
+      "frequency",
+      "select",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-058",
+    "uuid": "431799d6-4e79-bdf2-573d-4cbc8112982e",
+    "name": "Kuronami Ghost",
+    "weapon": "Ghost",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "Kuronami",
+    "image": "https://media.valorant-api.com/weaponskins/431799d6-4e79-bdf2-573d-4cbc8112982e/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "ghost",
+      "kuronami",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-059",
+    "uuid": "3f59b69f-4391-b0ee-705e-329175931502",
+    "name": "NO LIMITS Ghost",
+    "weapon": "Ghost",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "NO LIMITS",
+    "image": "https://media.valorant-api.com/weaponskins/3f59b69f-4391-b0ee-705e-329175931502/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "ghost",
+      "no limits",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-060",
+    "uuid": "bb28991f-4ca9-ca54-962d-31b68c838625",
+    "name": "Recon Ghost",
+    "weapon": "Ghost",
+    "category": "Sidearm",
+    "tier": "Premium",
+    "collection": "Recon",
+    "image": "https://media.valorant-api.com/weaponskins/bb28991f-4ca9-ca54-962d-31b68c838625/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 3
+    },
+    "tags": [
+      "ghost",
+      "recon",
+      "premium",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-061",
+    "uuid": "2fcdb6c8-4183-0079-13fe-2cb51da0b87c",
+    "name": "Soulstrife Ghost",
+    "weapon": "Ghost",
+    "category": "Sidearm",
+    "tier": "Premium",
+    "collection": "Soulstrife",
+    "image": "https://media.valorant-api.com/weaponskins/2fcdb6c8-4183-0079-13fe-2cb51da0b87c/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 2
+    },
+    "tags": [
+      "ghost",
+      "soulstrife",
+      "premium",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-062",
+    "uuid": "48486283-48d8-cb8b-01c9-9b9409ab1d4d",
+    "name": "Valiant Hero Ghost",
+    "weapon": "Ghost",
+    "category": "Sidearm",
+    "tier": "Premium",
+    "collection": "Valiant Hero",
+    "image": "https://media.valorant-api.com/weaponskins/48486283-48d8-cb8b-01c9-9b9409ab1d4d/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "ghost",
+      "valiant hero",
+      "premium",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-063",
+    "uuid": "56f74904-457e-b08b-0cbd-d6bd7c39d267",
+    "name": "Aeris Guardian",
+    "weapon": "Guardian",
+    "category": "Rifle",
+    "tier": "Exclusive",
+    "collection": "Aeris",
+    "image": "https://media.valorant-api.com/weaponskins/56f74904-457e-b08b-0cbd-d6bd7c39d267/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "guardian",
+      "aeris",
+      "exclusive",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-064",
+    "uuid": "5bf741d9-4e0f-12c3-17d1-129befd702cd",
+    "name": "Dolmir's Revenge Guardian",
+    "weapon": "Guardian",
+    "category": "Rifle",
+    "tier": "Exclusive",
+    "collection": "Dolmir's Revenge",
+    "image": "https://media.valorant-api.com/weaponskins/5bf741d9-4e0f-12c3-17d1-129befd702cd/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "guardian",
+      "dolmir's revenge",
+      "exclusive",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-065",
+    "uuid": "06854a71-4eac-cb4c-cdbe-bbbdda492e9c",
+    "name": "Hydrodip Guardian",
+    "weapon": "Guardian",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": "Hydrodip",
+    "image": "https://media.valorant-api.com/weaponskins/06854a71-4eac-cb4c-cdbe-bbbdda492e9c/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "guardian",
+      "hydrodip",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-066",
+    "uuid": "f4eaad15-4fb4-a91b-f8a1-deb0caa3cece",
+    "name": "Keepsake Guardian",
+    "weapon": "Guardian",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": "Keepsake",
+    "image": "https://media.valorant-api.com/weaponskins/f4eaad15-4fb4-a91b-f8a1-deb0caa3cece/displayicon.png",
+    "details": {
+      "chromasCount": 3,
+      "levelsCount": 1
+    },
+    "tags": [
+      "guardian",
+      "keepsake",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-067",
+    "uuid": "6141a40d-48cf-8466-6d46-558c0ff145ea",
+    "name": "Nebula Guardian",
+    "weapon": "Guardian",
+    "category": "Rifle",
+    "tier": "Premium",
+    "collection": "Nebula",
+    "image": "https://media.valorant-api.com/weaponskins/6141a40d-48cf-8466-6d46-558c0ff145ea/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "guardian",
+      "nebula",
+      "premium",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-068",
+    "uuid": "db348da1-49f2-0bad-b70a-e4ade9d31655",
+    "name": "Reaver Guardian",
+    "weapon": "Guardian",
+    "category": "Rifle",
+    "tier": "Premium",
+    "collection": "Reaver",
+    "image": "https://media.valorant-api.com/weaponskins/db348da1-49f2-0bad-b70a-e4ade9d31655/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "guardian",
+      "reaver",
+      "premium",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-069",
+    "uuid": "26e675c5-46cc-65fb-7be2-db8a64dbde48",
+    "name": "Signature Guardian",
+    "weapon": "Guardian",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": "Signature",
+    "image": "https://media.valorant-api.com/weaponskins/26e675c5-46cc-65fb-7be2-db8a64dbde48/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "guardian",
+      "signature",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-070",
+    "uuid": "3ab36c94-4c91-d722-6f10-11bbbe382159",
+    "name": "Spitfire Guardian",
+    "weapon": "Guardian",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": "Spitfire",
+    "image": "https://media.valorant-api.com/weaponskins/3ab36c94-4c91-d722-6f10-11bbbe382159/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "guardian",
+      "spitfire",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-071",
+    "uuid": "6779d117-4a4b-d534-1f35-10a52f570694",
+    "name": "Wonderstallion Guardian",
+    "weapon": "Guardian",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": "Wonderstallion",
+    "image": "https://media.valorant-api.com/weaponskins/6779d117-4a4b-d534-1f35-10a52f570694/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "guardian",
+      "wonderstallion",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-072",
+    "uuid": "4d2ec3f4-446e-a501-74d8-5ab750f50984",
+    "name": "ChronoVoid Judge",
+    "weapon": "Judge",
+    "category": "Shotgun",
+    "tier": "Exclusive",
+    "collection": "ChronoVoid",
+    "image": "https://media.valorant-api.com/weaponskins/4d2ec3f4-446e-a501-74d8-5ab750f50984/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "judge",
+      "chronovoid",
+      "exclusive",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-073",
+    "uuid": "8b1dcb7f-4e76-1d0d-0c77-fcbad16aed98",
+    "name": "Divergence Judge",
+    "weapon": "Judge",
+    "category": "Shotgun",
+    "tier": "Exclusive",
+    "collection": "Divergence",
+    "image": "https://media.valorant-api.com/weaponskins/8b1dcb7f-4e76-1d0d-0c77-fcbad16aed98/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "judge",
+      "divergence",
+      "exclusive",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-074",
+    "uuid": "4b77be03-4410-1ac5-0b9e-82b326cd990f",
+    "name": "Gridcrash Judge",
+    "weapon": "Judge",
+    "category": "Shotgun",
+    "tier": "Select",
+    "collection": "Gridcrash",
+    "image": "https://media.valorant-api.com/weaponskins/4b77be03-4410-1ac5-0b9e-82b326cd990f/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "judge",
+      "gridcrash",
+      "select",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-075",
+    "uuid": "ba93a991-407f-0c47-2d26-72a4196b4164",
+    "name": "Jigsaw Judge",
+    "weapon": "Judge",
+    "category": "Shotgun",
+    "tier": "Select",
+    "collection": "Jigsaw",
+    "image": "https://media.valorant-api.com/weaponskins/ba93a991-407f-0c47-2d26-72a4196b4164/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "judge",
+      "jigsaw",
+      "select",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-076",
+    "uuid": "5d217dd0-4f2c-cfca-274e-3f8f9d518b13",
+    "name": "POLYfox Judge",
+    "weapon": "Judge",
+    "category": "Shotgun",
+    "tier": "Select",
+    "collection": "POLYfox",
+    "image": "https://media.valorant-api.com/weaponskins/5d217dd0-4f2c-cfca-274e-3f8f9d518b13/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "judge",
+      "polyfox",
+      "select",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-077",
+    "uuid": "5324bc65-44aa-1a16-ede4-0e9b56f35d0e",
+    "name": "Smite Judge",
+    "weapon": "Judge",
+    "category": "Shotgun",
+    "tier": "Select",
+    "collection": "Smite",
+    "image": "https://media.valorant-api.com/weaponskins/5324bc65-44aa-1a16-ede4-0e9b56f35d0e/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "judge",
+      "smite",
+      "select",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-078",
+    "uuid": "91cea710-495b-fd95-9e7a-6c928a0c5449",
+    "name": "Tilde Judge",
+    "weapon": "Judge",
+    "category": "Shotgun",
+    "tier": "Deluxe",
+    "collection": "Tilde",
+    "image": "https://media.valorant-api.com/weaponskins/91cea710-495b-fd95-9e7a-6c928a0c5449/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "judge",
+      "tilde",
+      "deluxe",
+      "shotgun"
+    ]
+  },
+  {
+    "id": "skin-079",
+    "uuid": "fefdedbe-447d-b86a-b7dd-dab6d605cf6a",
+    "name": "Chromedek Marshal",
+    "weapon": "Marshal",
+    "category": "Sniper",
+    "tier": "Deluxe",
+    "collection": "Chromedek",
+    "image": "https://media.valorant-api.com/weaponskins/fefdedbe-447d-b86a-b7dd-dab6d605cf6a/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "marshal",
+      "chromedek",
+      "deluxe",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-080",
+    "uuid": "6250b40a-43a4-55d8-79d4-f6838d58151d",
+    "name": "Doodle Buds Marshal",
+    "weapon": "Marshal",
+    "category": "Sniper",
+    "tier": "Premium",
+    "collection": "Doodle Buds",
+    "image": "https://media.valorant-api.com/weaponskins/6250b40a-43a4-55d8-79d4-f6838d58151d/displayicon.png",
+    "details": {
+      "chromasCount": 3,
+      "levelsCount": 2
+    },
+    "tags": [
+      "marshal",
+      "doodle buds",
+      "premium",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-081",
+    "uuid": "fb9ff2b0-4d71-d53c-364e-fe98fb5a2411",
+    "name": "Kuronami Marshal",
+    "weapon": "Marshal",
+    "category": "Sniper",
+    "tier": "Exclusive",
+    "collection": "Kuronami",
+    "image": "https://media.valorant-api.com/weaponskins/fb9ff2b0-4d71-d53c-364e-fe98fb5a2411/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "marshal",
+      "kuronami",
+      "exclusive",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-082",
+    "uuid": "685af060-4934-e262-543d-5d96ed42257d",
+    "name": "Nocturnum Marshal",
+    "weapon": "Marshal",
+    "category": "Sniper",
+    "tier": "Exclusive",
+    "collection": "Nocturnum",
+    "image": "https://media.valorant-api.com/weaponskins/685af060-4934-e262-543d-5d96ed42257d/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "marshal",
+      "nocturnum",
+      "exclusive",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-083",
+    "uuid": "dc0fd062-4658-519c-0c21-18a0943f123b",
+    "name": "Sandswept Marshal",
+    "weapon": "Marshal",
+    "category": "Sniper",
+    "tier": "Deluxe",
+    "collection": "Sandswept",
+    "image": "https://media.valorant-api.com/weaponskins/dc0fd062-4658-519c-0c21-18a0943f123b/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "marshal",
+      "sandswept",
+      "deluxe",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-084",
+    "uuid": "e64be1b4-4935-5215-874b-939d3b0ea57e",
+    "name": "Switchback Marshal",
+    "weapon": "Marshal",
+    "category": "Sniper",
+    "tier": "Select",
+    "collection": "Switchback",
+    "image": "https://media.valorant-api.com/weaponskins/e64be1b4-4935-5215-874b-939d3b0ea57e/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "marshal",
+      "switchback",
+      "select",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-085",
+    "uuid": "c8b926df-4554-1b07-5a43-a9850bafca96",
+    "name": ".SYS Melee",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": ".SYS",
+    "image": "https://media.valorant-api.com/weaponskins/c8b926df-4554-1b07-5a43-a9850bafca96/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      ".sys",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-086",
+    "uuid": "f219f169-4652-4dad-a8ef-548416ae24c7",
+    "name": "ATLAS // CMD Baton",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "ATLAS // CMD",
+    "image": "https://media.valorant-api.com/weaponskins/f219f169-4652-4dad-a8ef-548416ae24c7/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "atlas // cmd",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-087",
+    "uuid": "3e633a9a-482a-30fb-90da-059ff6cd400b",
+    "name": "Blades of Primordia",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Primordium",
+    "image": "https://media.valorant-api.com/weaponskins/3e633a9a-482a-30fb-90da-059ff6cd400b/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 2
+    },
+    "tags": [
+      "melee",
+      "primordium",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-088",
+    "uuid": "cd6ce089-43fa-c4dc-3f8f-0391cb604b5d",
+    "name": "Caeruleus",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Abyssal",
+    "image": "https://media.valorant-api.com/weaponskins/cd6ce089-43fa-c4dc-3f8f-0391cb604b5d/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "abyssal",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-089",
+    "uuid": "d901cc46-43c7-ebe8-9c5a-f7963f1a4db3",
+    "name": "Champions 2025 Butterfly Knife",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Champions 2025",
+    "image": "https://media.valorant-api.com/weaponskins/d901cc46-43c7-ebe8-9c5a-f7963f1a4db3/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 3
+    },
+    "tags": [
+      "melee",
+      "champions 2025",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-090",
+    "uuid": "52080fe5-4903-41df-4538-32b3377866d0",
+    "name": "CYRAX Fanblade",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "CYRAX",
+    "image": "https://media.valorant-api.com/weaponskins/52080fe5-4903-41df-4538-32b3377866d0/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 2
+    },
+    "tags": [
+      "melee",
+      "cyrax",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-091",
+    "uuid": "2e4300f9-49b3-6bbe-af7c-94a6f56ff12e",
+    "name": "Equilibrium",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Kohaku & Matsuba",
+    "image": "https://media.valorant-api.com/weaponskins/2e4300f9-49b3-6bbe-af7c-94a6f56ff12e/displayicon.png",
+    "details": {
+      "chromasCount": 2,
+      "levelsCount": 2
+    },
+    "tags": [
+      "melee",
+      "kohaku & matsuba",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-092",
+    "uuid": "f91a1dd8-4f5f-bce4-f01d-4da95322c485",
+    "name": "Gaia's Wrath",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Gaia's Vengeance",
+    "image": "https://media.valorant-api.com/weaponskins/f91a1dd8-4f5f-bce4-f01d-4da95322c485/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 2
+    },
+    "tags": [
+      "melee",
+      "gaia's vengeance",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-093",
+    "uuid": "40b39690-4ec1-a3f2-a33e-60b2b96174d4",
+    "name": "Helix Daggers",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Helix",
+    "image": "https://media.valorant-api.com/weaponskins/40b39690-4ec1-a3f2-a33e-60b2b96174d4/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 2
+    },
+    "tags": [
+      "melee",
+      "helix",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-094",
+    "uuid": "050aa35d-41b7-241c-d0b5-23b53ab0769a",
+    "name": "Intergrade Blade",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Intergrade",
+    "image": "https://media.valorant-api.com/weaponskins/050aa35d-41b7-241c-d0b5-23b53ab0769a/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "intergrade",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-095",
+    "uuid": "e8353608-4265-0adc-0993-21b7012dbb61",
+    "name": "Keys to Elysium",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Keys to Elysium",
+    "image": "https://media.valorant-api.com/weaponskins/e8353608-4265-0adc-0993-21b7012dbb61/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "keys to elysium",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-096",
+    "uuid": "59f627f1-42f3-670d-5323-3499c2913289",
+    "name": "Magepunk Shock Gauntlet",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Magepunk",
+    "image": "https://media.valorant-api.com/weaponskins/59f627f1-42f3-670d-5323-3499c2913289/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 2
+    },
+    "tags": [
+      "melee",
+      "magepunk",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-097",
+    "uuid": "a4c41553-4ba5-efee-5685-7a9f0cdf7878",
+    "name": "Nebula Knife",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Nebula",
+    "image": "https://media.valorant-api.com/weaponskins/a4c41553-4ba5-efee-5685-7a9f0cdf7878/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "nebula",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-098",
+    "uuid": "8330a4c0-4e98-1cb7-9695-6b998b77138d",
+    "name": "Obsidiana",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Piedra del Sol",
+    "image": "https://media.valorant-api.com/weaponskins/8330a4c0-4e98-1cb7-9695-6b998b77138d/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "piedra del sol",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-099",
+    "uuid": "051564ec-45c0-60ba-3f17-95a06d69d632",
+    "name": "Overlay Dagger",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Overlay",
+    "image": "https://media.valorant-api.com/weaponskins/051564ec-45c0-60ba-3f17-95a06d69d632/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "overlay",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-100",
+    "uuid": "9237e734-4a2a-38ae-7438-6cbee901877d",
+    "name": "Prime//2.0 Karambit",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Prime//2.0",
+    "image": "https://media.valorant-api.com/weaponskins/9237e734-4a2a-38ae-7438-6cbee901877d/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 2
+    },
+    "tags": [
+      "melee",
+      "prime//2.0",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-101",
+    "uuid": "39cf499b-4f82-e875-5320-b0a1d7fc58d4",
+    "name": "Recon Balisong",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Recon",
+    "image": "https://media.valorant-api.com/weaponskins/39cf499b-4f82-e875-5320-b0a1d7fc58d4/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 2
+    },
+    "tags": [
+      "melee",
+      "recon",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-102",
+    "uuid": "9c350ebe-458b-e6ed-ab77-2fb00cf249c1",
+    "name": "Ruin Dagger",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Ruin",
+    "image": "https://media.valorant-api.com/weaponskins/9c350ebe-458b-e6ed-ab77-2fb00cf249c1/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "ruin",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-103",
+    "uuid": "362a42f4-4404-db85-267c-55bbe1b08f52",
+    "name": "Sky Reaper Sword",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Sky Reaper",
+    "image": "https://media.valorant-api.com/weaponskins/362a42f4-4404-db85-267c-55bbe1b08f52/displayicon.png",
+    "details": {
+      "chromasCount": 3,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "sky reaper",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-104",
+    "uuid": "45129867-4977-e2a5-bead-cb828101b623",
+    "name": "Songsteel",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Songsteel",
+    "image": "https://media.valorant-api.com/weaponskins/45129867-4977-e2a5-bead-cb828101b623/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "songsteel",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-105",
+    "uuid": "729b8a6a-47e9-ec6a-67ef-068814d1f7d6",
+    "name": "Switchback Ascender",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Switchback",
+    "image": "https://media.valorant-api.com/weaponskins/729b8a6a-47e9-ec6a-67ef-068814d1f7d6/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "switchback",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-106",
+    "uuid": "320e6e52-4f31-1857-b759-82903334d97e",
+    "name": "VALORANT GO! Vol. 3 Dagger",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "VALORANT GO! Vol. 3",
+    "image": "https://media.valorant-api.com/weaponskins/320e6e52-4f31-1857-b759-82903334d97e/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "melee",
+      "valorant go! vol. 3",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-107",
+    "uuid": "400bb847-4f4f-a39e-cd52-589f00b2204f",
+    "name": "Waveform",
+    "weapon": "Melee",
+    "category": "Melee",
+    "tier": "Exclusive",
+    "collection": "Spectrum",
+    "image": "https://media.valorant-api.com/weaponskins/400bb847-4f4f-a39e-cd52-589f00b2204f/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 2
+    },
+    "tags": [
+      "melee",
+      "spectrum",
+      "exclusive"
+    ]
+  },
+  {
+    "id": "skin-108",
+    "uuid": "befa2f32-410f-a418-d8d3-b194dcf2ec6d",
+    "name": "Aerosol Odin",
+    "weapon": "Odin",
+    "category": "Heavy",
+    "tier": "Select",
+    "collection": "Aerosol",
+    "image": "https://media.valorant-api.com/weaponskins/befa2f32-410f-a418-d8d3-b194dcf2ec6d/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "odin",
+      "aerosol",
+      "select",
+      "heavy"
+    ]
+  },
+  {
+    "id": "skin-109",
+    "uuid": "fa1c05fd-49fc-ad93-17d8-f0aaf11874cd",
+    "name": "Evori Dreamwings Odin",
+    "weapon": "Odin",
+    "category": "Heavy",
+    "tier": "Ultra",
+    "collection": "Evori Dreamwings",
+    "image": "https://media.valorant-api.com/weaponskins/fa1c05fd-49fc-ad93-17d8-f0aaf11874cd/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "odin",
+      "evori dreamwings",
+      "ultra",
+      "heavy"
+    ]
+  },
+  {
+    "id": "skin-110",
+    "uuid": "57523cf0-4574-968b-9f17-168e3bdb6d0d",
+    "name": "Lightwave Odin",
+    "weapon": "Odin",
+    "category": "Heavy",
+    "tier": "Select",
+    "collection": "Lightwave",
+    "image": "https://media.valorant-api.com/weaponskins/57523cf0-4574-968b-9f17-168e3bdb6d0d/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "odin",
+      "lightwave",
+      "select",
+      "heavy"
+    ]
+  },
+  {
+    "id": "skin-111",
+    "uuid": "157bcebe-484d-82e2-2a60-c8b4b11197ea",
+    "name": "Prime//2.0 Odin",
+    "weapon": "Odin",
+    "category": "Heavy",
+    "tier": "Premium",
+    "collection": "Prime//2.0",
+    "image": "https://media.valorant-api.com/weaponskins/157bcebe-484d-82e2-2a60-c8b4b11197ea/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "odin",
+      "prime//2.0",
+      "premium",
+      "heavy"
+    ]
+  },
+  {
+    "id": "skin-112",
+    "uuid": "9e648b20-4ed5-1f34-87a9-979cbe9a958a",
+    "name": "Smite Odin",
+    "weapon": "Odin",
+    "category": "Heavy",
+    "tier": "Select",
+    "collection": "Smite",
+    "image": "https://media.valorant-api.com/weaponskins/9e648b20-4ed5-1f34-87a9-979cbe9a958a/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "odin",
+      "smite",
+      "select",
+      "heavy"
+    ]
+  },
+  {
+    "id": "skin-113",
+    "uuid": "201918d4-4c69-a91e-6a4f-6b86b084df1e",
+    "name": "Blush Operator",
+    "weapon": "Operator",
+    "category": "Sniper",
+    "tier": "Select",
+    "collection": "Blush",
+    "image": "https://media.valorant-api.com/weaponskins/201918d4-4c69-a91e-6a4f-6b86b084df1e/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "operator",
+      "blush",
+      "select",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-114",
+    "uuid": "d722313d-43cb-b38d-7841-75880a3ed2cb",
     "name": "Elderflame Operator",
     "weapon": "Operator",
     "category": "Sniper",
     "tier": "Ultra",
     "collection": "Elderflame",
-    "image": "https://media.valorant-api.com/weaponskins/23013d33-40b5-c035-71cb-7080536440e3/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["operator", "dragon", "ultra", "elderflame"]
+    "image": "https://media.valorant-api.com/weaponskins/d722313d-43cb-b38d-7841-75880a3ed2cb/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "operator",
+      "elderflame",
+      "ultra",
+      "sniper"
+    ]
   },
   {
-    "id": "skin-004",
-    "name": "Glitchpop Phantom",
-    "weapon": "Phantom",
-    "category": "Rifle",
-    "tier": "Exclusive",
-    "collection": "Glitchpop",
-    "image": "https://media.valorant-api.com/weaponskins/f233486a-49d7-8e6f-ef81-79b8a05c6d36/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["phantom", "glitchpop", "exclusive", "cyberpunk"]
-  },
-  {
-    "id": "skin-005",
-    "name": "Ion Sheriff",
-    "weapon": "Sheriff",
-    "category": "Sidearm",
+    "id": "skin-115",
+    "uuid": "c21e2f34-4b8c-4350-33c8-a8b626ecaadc",
+    "name": "Gravitational Uranium Neuroblaster Operator",
+    "weapon": "Operator",
+    "category": "Sniper",
     "tier": "Premium",
-    "collection": "Ion",
-    "image": "https://media.valorant-api.com/weaponskins/cb6d0f50-4d57-1d22-fb39-509aa091be86/displayicon.png",
-    "details": { "chromasCount": 1, "levelsCount": 4 },
-    "tags": ["sheriff", "ion", "futuristic", "premium"]
+    "collection": "Gravitational Uranium Neuroblaster",
+    "image": "https://media.valorant-api.com/weaponskins/c21e2f34-4b8c-4350-33c8-a8b626ecaadc/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 2
+    },
+    "tags": [
+      "operator",
+      "gravitational uranium neuroblaster",
+      "premium",
+      "sniper"
+    ]
   },
   {
-    "id": "skin-006",
-    "name": "Spectrum Classic",
-    "weapon": "Classic",
-    "category": "Sidearm",
-    "tier": "Exclusive",
-    "collection": "Spectrum",
-    "image": "https://media.valorant-api.com/weaponskins/9e3f94bd-449e-ec89-40ea-eb99e3a6a978/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["classic", "spectrum", "zedd", "exclusive"]
+    "id": "skin-116",
+    "uuid": "b035b1a2-48aa-6e3d-af67-35b48dd21f49",
+    "name": "Intertwine Operator",
+    "weapon": "Operator",
+    "category": "Sniper",
+    "tier": "Select",
+    "collection": "Intertwine",
+    "image": "https://media.valorant-api.com/weaponskins/b035b1a2-48aa-6e3d-af67-35b48dd21f49/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "operator",
+      "intertwine",
+      "select",
+      "sniper"
+    ]
   },
   {
-    "id": "skin-007",
-    "name": "Kuronami Vandal",
-    "weapon": "Vandal",
-    "category": "Rifle",
-    "tier": "Exclusive",
-    "collection": "Kuronami",
-    "image": "https://media.valorant-api.com/weaponskins/940a0efb-4c07-4e6f-8703-b09e4fbbf774/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["vandal", "kuronami", "exclusive", "ninja"]
+    "id": "skin-117",
+    "uuid": "7c7d116b-4e3d-c63e-23bb-69a5bd9198b9",
+    "name": "Libretto Operator",
+    "weapon": "Operator",
+    "category": "Sniper",
+    "tier": "Select",
+    "collection": "Libretto",
+    "image": "https://media.valorant-api.com/weaponskins/7c7d116b-4e3d-c63e-23bb-69a5bd9198b9/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "operator",
+      "libretto",
+      "select",
+      "sniper"
+    ]
   },
   {
-    "id": "skin-008",
-    "name": "RGX 11z Pro Blade",
-    "weapon": "Melee",
-    "category": "Melee",
-    "tier": "Exclusive",
-    "collection": "RGX 11z Pro",
-    "image": "https://media.valorant-api.com/weaponskins/d2834b6b-4e1b-417d-2e2d-3294314c995f/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 2 },
-    "tags": ["melee", "knife", "rgx", "exclusive"]
-  },
-  {
-    "id": "skin-009",
-    "name": "Sovereign Ghost",
-    "weapon": "Ghost",
-    "category": "Sidearm",
-    "tier": "Premium",
-    "collection": "Sovereign",
-    "image": "https://media.valorant-api.com/weaponskins/3cda789b-4f9e-64ad-3081-3796d11634bc/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["ghost", "sovereign", "premium", "angelic"]
-  },
-  {
-    "id": "skin-010",
+    "id": "skin-118",
+    "uuid": "17831113-4ff0-a6c9-0b20-6f9c077d74a2",
     "name": "Origin Operator",
     "weapon": "Operator",
     "category": "Sniper",
     "tier": "Premium",
     "collection": "Origin",
-    "image": "https://media.valorant-api.com/weaponskins/4034293f-45b0-c6e9-b69e-50a3161ce27a/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["operator", "origin", "premium", "scifi"]
+    "image": "https://media.valorant-api.com/weaponskins/17831113-4ff0-a6c9-0b20-6f9c077d74a2/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "operator",
+      "origin",
+      "premium",
+      "sniper"
+    ]
   },
   {
-    "id": "skin-011",
-    "name": "Prime Phantom",
+    "id": "skin-119",
+    "uuid": "2460c852-4d1b-a9e3-ccda-43a8e30cb739",
+    "name": "Rogue Operator",
+    "weapon": "Operator",
+    "category": "Sniper",
+    "tier": "Exclusive",
+    "collection": "Rogue",
+    "image": "https://media.valorant-api.com/weaponskins/2460c852-4d1b-a9e3-ccda-43a8e30cb739/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "operator",
+      "rogue",
+      "exclusive",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-120",
+    "uuid": "973305d5-4ab1-b4d0-f5fa-ed88dea94f78",
+    "name": "Tacti-Treat Operator",
+    "weapon": "Operator",
+    "category": "Sniper",
+    "tier": "Select",
+    "collection": "Tacti-Treat",
+    "image": "https://media.valorant-api.com/weaponskins/973305d5-4ab1-b4d0-f5fa-ed88dea94f78/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "operator",
+      "tacti-treat",
+      "select",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-121",
+    "uuid": "0a9993ce-40fc-7de3-c396-e591064dc6d8",
+    "name": "Aperture Outlaw",
+    "weapon": "Outlaw",
+    "category": "Sniper",
+    "tier": "Deluxe",
+    "collection": "Aperture",
+    "image": "https://media.valorant-api.com/weaponskins/0a9993ce-40fc-7de3-c396-e591064dc6d8/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "outlaw",
+      "aperture",
+      "deluxe",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-122",
+    "uuid": "9fbeb60b-4c22-d736-b335-43ad53d0bc69",
+    "name": "Ego Outlaw",
+    "weapon": "Outlaw",
+    "category": "Sniper",
+    "tier": "Premium",
+    "collection": "Ego",
+    "image": "https://media.valorant-api.com/weaponskins/9fbeb60b-4c22-d736-b335-43ad53d0bc69/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "outlaw",
+      "ego",
+      "premium",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-123",
+    "uuid": "75b361a9-4adf-c3e8-6764-12be8933468a",
+    "name": "Overlay Outlaw",
+    "weapon": "Outlaw",
+    "category": "Sniper",
+    "tier": "Deluxe",
+    "collection": "Overlay",
+    "image": "https://media.valorant-api.com/weaponskins/75b361a9-4adf-c3e8-6764-12be8933468a/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "outlaw",
+      "overlay",
+      "deluxe",
+      "sniper"
+    ]
+  },
+  {
+    "id": "skin-124",
+    "uuid": "762aca85-4bf4-73a5-932a-2aa8407c31b3",
+    "name": "9 Lives Phantom",
+    "weapon": "Phantom",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": "9 Lives",
+    "image": "https://media.valorant-api.com/weaponskins/762aca85-4bf4-73a5-932a-2aa8407c31b3/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "phantom",
+      "9 lives",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-125",
+    "uuid": "02ed7299-4035-c973-4a26-9f8c6d454e63",
+    "name": "Blackspyre Phantom",
     "weapon": "Phantom",
     "category": "Rifle",
     "tier": "Exclusive",
-    "collection": "Prime",
-    "image": "https://media.valorant-api.com/weaponskins/d2834b6b-4e1b-417d-2e2d-3294314c995f/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["phantom", "prime", "exclusive"]
+    "collection": "Blackspyre",
+    "image": "https://media.valorant-api.com/weaponskins/02ed7299-4035-c973-4a26-9f8c6d454e63/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "phantom",
+      "blackspyre",
+      "exclusive",
+      "rifle"
+    ]
   },
   {
-    "id": "skin-012",
-    "name": "Reaver Sheriff",
-    "weapon": "Sheriff",
-    "category": "Sidearm",
-    "tier": "Premium",
-    "collection": "Reaver",
-    "image": "https://media.valorant-api.com/weaponskins/27a58dca-4d4b-8fde-d4da-d9b899d4cf67/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["sheriff", "reaver", "premium"]
+    "id": "skin-126",
+    "uuid": "cc1da8cd-452f-a007-0bf8-b68a471c3a6e",
+    "name": "Champions 2024 Phantom",
+    "weapon": "Phantom",
+    "category": "Rifle",
+    "tier": "Exclusive",
+    "collection": "Champions 2024",
+    "image": "https://media.valorant-api.com/weaponskins/cc1da8cd-452f-a007-0bf8-b68a471c3a6e/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 4
+    },
+    "tags": [
+      "phantom",
+      "champions 2024",
+      "exclusive",
+      "rifle"
+    ]
   },
   {
-    "id": "skin-013",
-    "name": "Ion Vandal",
-    "weapon": "Vandal",
+    "id": "skin-127",
+    "uuid": "3a091315-4e87-31d5-7cdb-27804a177fd2",
+    "name": "Doodle Buds Phantom",
+    "weapon": "Phantom",
     "category": "Rifle",
     "tier": "Premium",
-    "collection": "Ion",
-    "image": "https://media.valorant-api.com/weaponskins/43b8c946-44b3-d5cc-30b6-e88921dfcfed/displayicon.png",
-    "details": { "chromasCount": 1, "levelsCount": 4 },
-    "tags": ["vandal", "ion", "premium"]
+    "collection": "Doodle Buds",
+    "image": "https://media.valorant-api.com/weaponskins/3a091315-4e87-31d5-7cdb-27804a177fd2/displayicon.png",
+    "details": {
+      "chromasCount": 3,
+      "levelsCount": 2
+    },
+    "tags": [
+      "phantom",
+      "doodle buds",
+      "premium",
+      "rifle"
+    ]
   },
   {
-    "id": "skin-014",
-    "name": "Singularity Sheriff",
-    "weapon": "Sheriff",
-    "category": "Sidearm",
-    "tier": "Exclusive",
-    "collection": "Singularity",
-    "image": "https://media.valorant-api.com/weaponskins/04ee8992-4f3d-5b32-8495-26a978f64563/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["sheriff", "singularity", "exclusive"]
-  },
-  {
-    "id": "skin-015",
-    "name": "Glitchpop Vandal",
-    "weapon": "Vandal",
+    "id": "skin-128",
+    "uuid": "25a7f0f2-4bce-7e45-b4b0-ca9264f5dfcc",
+    "name": "Glitchpop Phantom",
+    "weapon": "Phantom",
     "category": "Rifle",
     "tier": "Exclusive",
     "collection": "Glitchpop",
-    "image": "https://media.valorant-api.com/weaponskins/62d8548a-4b24-8178-5a04-51829e2f5b4d/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["vandal", "glitchpop", "exclusive"]
+    "image": "https://media.valorant-api.com/weaponskins/25a7f0f2-4bce-7e45-b4b0-ca9264f5dfcc/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "phantom",
+      "glitchpop",
+      "exclusive",
+      "rifle"
+    ]
   },
   {
-    "id": "skin-016",
-    "name": "Ruination Vandal",
+    "id": "skin-129",
+    "uuid": "117c0aaa-4cb7-9849-8a4a-d785e24239bb",
+    "name": "Interhelm Phantom",
+    "weapon": "Phantom",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Interhelm",
+    "image": "https://media.valorant-api.com/weaponskins/117c0aaa-4cb7-9849-8a4a-d785e24239bb/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "phantom",
+      "interhelm",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-130",
+    "uuid": "f2531d6f-40d8-ad18-4e74-ed812e0a6b1f",
+    "name": "Magepunk Phantom",
+    "weapon": "Phantom",
+    "category": "Rifle",
+    "tier": "Premium",
+    "collection": "Magepunk",
+    "image": "https://media.valorant-api.com/weaponskins/f2531d6f-40d8-ad18-4e74-ed812e0a6b1f/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "phantom",
+      "magepunk",
+      "premium",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-131",
+    "uuid": "52417dc8-48b7-111a-b63b-5db108b2e63a",
+    "name": "Neo Frontier Phantom",
+    "weapon": "Phantom",
+    "category": "Rifle",
+    "tier": "Exclusive",
+    "collection": "Neo Frontier",
+    "image": "https://media.valorant-api.com/weaponskins/52417dc8-48b7-111a-b63b-5db108b2e63a/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "phantom",
+      "neo frontier",
+      "exclusive",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-132",
+    "uuid": "d556b1c2-46fa-fca4-0516-5c887fd2352a",
+    "name": "Piedra del Sol Phantom",
+    "weapon": "Phantom",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Piedra del Sol",
+    "image": "https://media.valorant-api.com/weaponskins/d556b1c2-46fa-fca4-0516-5c887fd2352a/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "phantom",
+      "piedra del sol",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-133",
+    "uuid": "4eb45d71-4fa4-be4f-7409-cf92123f1d22",
+    "name": "Radiant Entertainment System Phantom",
+    "weapon": "Phantom",
+    "category": "Rifle",
+    "tier": "Ultra",
+    "collection": "Radiant Entertainment System",
+    "image": "https://media.valorant-api.com/weaponskins/4eb45d71-4fa4-be4f-7409-cf92123f1d22/displayicon.png",
+    "details": {
+      "chromasCount": 3,
+      "levelsCount": 4
+    },
+    "tags": [
+      "phantom",
+      "radiant entertainment system",
+      "ultra",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-134",
+    "uuid": "cd07ba8f-4dae-0410-582e-71acdef102ce",
+    "name": "Sarmad Phantom",
+    "weapon": "Phantom",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Sarmad",
+    "image": "https://media.valorant-api.com/weaponskins/cd07ba8f-4dae-0410-582e-71acdef102ce/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "phantom",
+      "sarmad",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-135",
+    "uuid": "a74f77fd-4e69-f16e-b1eb-ceb5198f423d",
+    "name": "Snowfall Phantom",
+    "weapon": "Phantom",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Snowfall",
+    "image": "https://media.valorant-api.com/weaponskinlevels/00eb5b5b-4697-44b5-a926-7e86b730e812/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "phantom",
+      "snowfall",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-136",
+    "uuid": "b737c103-4c61-5a4b-33e1-f0a12f9ceba8",
+    "name": "Tacti-Guild Phantom",
+    "weapon": "Phantom",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": "Tacti-Guild",
+    "image": "https://media.valorant-api.com/weaponskins/b737c103-4c61-5a4b-33e1-f0a12f9ceba8/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "phantom",
+      "tacti-guild",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-137",
+    "uuid": "bf797f24-4ec0-a18a-e592-01b48ff77736",
+    "name": "VALORANT GO! Vol. 3 Phantom",
+    "weapon": "Phantom",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "VALORANT GO! Vol. 3",
+    "image": "https://media.valorant-api.com/weaponskins/bf797f24-4ec0-a18a-e592-01b48ff77736/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "phantom",
+      "valorant go! vol. 3",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-138",
+    "uuid": "1946d021-4c01-2cc7-d29e-4eb9e90279cd",
+    "name": "Altitude Sheriff",
+    "weapon": "Sheriff",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "Altitude",
+    "image": "https://media.valorant-api.com/weaponskins/1946d021-4c01-2cc7-d29e-4eb9e90279cd/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "sheriff",
+      "altitude",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-139",
+    "uuid": "db5db925-45cc-9a63-3351-6ba36ef1bb9c",
+    "name": "Composite Sheriff",
+    "weapon": "Sheriff",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "Composite",
+    "image": "https://media.valorant-api.com/weaponskins/db5db925-45cc-9a63-3351-6ba36ef1bb9c/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "sheriff",
+      "composite",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-140",
+    "uuid": "121bc438-4748-b2ee-2c58-768c8c26838b",
+    "name": "Game Over Sheriff",
+    "weapon": "Sheriff",
+    "category": "Sidearm",
+    "tier": "Select",
+    "collection": "Jett",
+    "image": "https://media.valorant-api.com/weaponskinlevels/443f5a29-4d5e-d63e-a3c6-ada7713172fa/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "sheriff",
+      "jett",
+      "select",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-141",
+    "uuid": "95eb82e2-4859-5564-7b3b-ddbf2fb8088d",
+    "name": "K/TAC Sheriff",
+    "weapon": "Sheriff",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "K/TAC",
+    "image": "https://media.valorant-api.com/weaponskins/95eb82e2-4859-5564-7b3b-ddbf2fb8088d/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "sheriff",
+      "k/tac",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-142",
+    "uuid": "50401da0-4915-a924-c3f3-2bb6949d482c",
+    "name": "Moon Scout Sheriff",
+    "weapon": "Sheriff",
+    "category": "Sidearm",
+    "tier": "Select",
+    "collection": "Moon Scout",
+    "image": "https://media.valorant-api.com/weaponskins/50401da0-4915-a924-c3f3-2bb6949d482c/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "sheriff",
+      "moon scout",
+      "select",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-143",
+    "uuid": "63260230-44aa-2a9f-71db-329e2a3afab5",
+    "name": "Overlay Sheriff",
+    "weapon": "Sheriff",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "Overlay",
+    "image": "https://media.valorant-api.com/weaponskins/63260230-44aa-2a9f-71db-329e2a3afab5/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "sheriff",
+      "overlay",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-144",
+    "uuid": "84589da8-4e2b-11bf-ca52-b88e6b7e1dbd",
+    "name": "Protocol 781-A Sheriff",
+    "weapon": "Sheriff",
+    "category": "Sidearm",
+    "tier": "Ultra",
+    "collection": "Protocol 781-A",
+    "image": "https://media.valorant-api.com/weaponskins/84589da8-4e2b-11bf-ca52-b88e6b7e1dbd/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 5
+    },
+    "tags": [
+      "sheriff",
+      "protocol 781-a",
+      "ultra",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-145",
+    "uuid": "2ba3ded8-47d5-58e3-1307-39800214636d",
+    "name": "Sentinels of Light Sheriff",
+    "weapon": "Sheriff",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "Sentinels of Light",
+    "image": "https://media.valorant-api.com/weaponskins/2ba3ded8-47d5-58e3-1307-39800214636d/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "sheriff",
+      "sentinels of light",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-146",
+    "uuid": "42eaceac-46b2-eec0-2cca-10937761fe9e",
+    "name": "Varnish Sheriff",
+    "weapon": "Sheriff",
+    "category": "Sidearm",
+    "tier": "Select",
+    "collection": "Varnish",
+    "image": "https://media.valorant-api.com/weaponskins/42eaceac-46b2-eec0-2cca-10937761fe9e/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "sheriff",
+      "varnish",
+      "select",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-147",
+    "uuid": "9a37b09b-4768-b368-52ef-58ac62564637",
+    "name": "Doodle Buds Shorty",
+    "weapon": "Shorty",
+    "category": "Sidearm",
+    "tier": "Premium",
+    "collection": "Doodle Buds",
+    "image": "https://media.valorant-api.com/weaponskins/9a37b09b-4768-b368-52ef-58ac62564637/displayicon.png",
+    "details": {
+      "chromasCount": 3,
+      "levelsCount": 2
+    },
+    "tags": [
+      "shorty",
+      "doodle buds",
+      "premium",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-148",
+    "uuid": "3a921c7b-4e8f-8543-bee8-01ba6da86874",
+    "name": "Hivemind Shorty",
+    "weapon": "Shorty",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "Hivemind",
+    "image": "https://media.valorant-api.com/weaponskins/3a921c7b-4e8f-8543-bee8-01ba6da86874/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "shorty",
+      "hivemind",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-149",
+    "uuid": "de88d366-4d2b-655f-345c-719b97ddf9d9",
+    "name": "Neo Frontier Shorty",
+    "weapon": "Shorty",
+    "category": "Sidearm",
+    "tier": "Exclusive",
+    "collection": "Neo Frontier",
+    "image": "https://media.valorant-api.com/weaponskins/de88d366-4d2b-655f-345c-719b97ddf9d9/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "shorty",
+      "neo frontier",
+      "exclusive",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-150",
+    "uuid": "acedb6db-407b-5d62-9c27-07bbb2313fe3",
+    "name": "Rune Stone Shorty",
+    "weapon": "Shorty",
+    "category": "Sidearm",
+    "tier": "Select",
+    "collection": "Rune Stone",
+    "image": "https://media.valorant-api.com/weaponskins/acedb6db-407b-5d62-9c27-07bbb2313fe3/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "shorty",
+      "rune stone",
+      "select",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-151",
+    "uuid": "30635237-4877-4ea4-5ac4-239474d3a662",
+    "name": "Wasteland Shorty",
+    "weapon": "Shorty",
+    "category": "Sidearm",
+    "tier": "Deluxe",
+    "collection": "Wasteland",
+    "image": "https://media.valorant-api.com/weaponskins/30635237-4877-4ea4-5ac4-239474d3a662/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "shorty",
+      "wasteland",
+      "deluxe",
+      "sidearm"
+    ]
+  },
+  {
+    "id": "skin-152",
+    "uuid": "2052a76e-411a-ebfc-e516-fd80dba0ddf9",
+    "name": "Blackspyre Spectre",
+    "weapon": "Spectre",
+    "category": "SMG",
+    "tier": "Exclusive",
+    "collection": "Blackspyre",
+    "image": "https://media.valorant-api.com/weaponskins/2052a76e-411a-ebfc-e516-fd80dba0ddf9/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "spectre",
+      "blackspyre",
+      "exclusive",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-153",
+    "uuid": "e655b7f1-499f-fcc9-fb44-20af54f3c701",
+    "name": "Emberclad Spectre",
+    "weapon": "Spectre",
+    "category": "SMG",
+    "tier": "Deluxe",
+    "collection": "Emberclad",
+    "image": "https://media.valorant-api.com/weaponskins/e655b7f1-499f-fcc9-fb44-20af54f3c701/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "spectre",
+      "emberclad",
+      "deluxe",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-154",
+    "uuid": "ff7784c0-493b-0f0f-9a7b-f1975a449154",
+    "name": "Helix Spectre",
+    "weapon": "Spectre",
+    "category": "SMG",
+    "tier": "Premium",
+    "collection": "Helix",
+    "image": "https://media.valorant-api.com/weaponskins/ff7784c0-493b-0f0f-9a7b-f1975a449154/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "spectre",
+      "helix",
+      "premium",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-155",
+    "uuid": "05eebe8b-47d5-a6c5-9dbf-0da47f93842e",
+    "name": "Jellybeam Spectre",
+    "weapon": "Spectre",
+    "category": "SMG",
+    "tier": "Deluxe",
+    "collection": "Jellybeam",
+    "image": "https://media.valorant-api.com/weaponskins/05eebe8b-47d5-a6c5-9dbf-0da47f93842e/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "spectre",
+      "jellybeam",
+      "deluxe",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-156",
+    "uuid": "f31e4763-458a-961c-f958-ad8ea4973021",
+    "name": "Montage Spectre",
+    "weapon": "Spectre",
+    "category": "SMG",
+    "tier": "Deluxe",
+    "collection": "Montage",
+    "image": "https://media.valorant-api.com/weaponskins/f31e4763-458a-961c-f958-ad8ea4973021/displayicon.png",
+    "details": {
+      "chromasCount": 3,
+      "levelsCount": 1
+    },
+    "tags": [
+      "spectre",
+      "montage",
+      "deluxe",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-157",
+    "uuid": "eaa73ab9-4688-0c40-09ad-85b535a50723",
+    "name": "Protocol 781-A Spectre",
+    "weapon": "Spectre",
+    "category": "SMG",
+    "tier": "Ultra",
+    "collection": "Protocol 781-A",
+    "image": "https://media.valorant-api.com/weaponskins/eaa73ab9-4688-0c40-09ad-85b535a50723/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 5
+    },
+    "tags": [
+      "spectre",
+      "protocol 781-a",
+      "ultra",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-158",
+    "uuid": "e22a30b2-413b-e194-3cd6-47b20b825feb",
+    "name": "Sandswept Spectre",
+    "weapon": "Spectre",
+    "category": "SMG",
+    "tier": "Deluxe",
+    "collection": "Sandswept",
+    "image": "https://media.valorant-api.com/weaponskins/e22a30b2-413b-e194-3cd6-47b20b825feb/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "spectre",
+      "sandswept",
+      "deluxe",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-159",
+    "uuid": "a79fdeee-49d6-1f96-432d-c6929d931bd2",
+    "name": "Solarex Spectre",
+    "weapon": "Spectre",
+    "category": "SMG",
+    "tier": "Deluxe",
+    "collection": "Solarex",
+    "image": "https://media.valorant-api.com/weaponskins/a79fdeee-49d6-1f96-432d-c6929d931bd2/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "spectre",
+      "solarex",
+      "deluxe",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-160",
+    "uuid": "910991b7-40de-183d-12ea-d99e67cfa910",
+    "name": "Tigris Spectre",
+    "weapon": "Spectre",
+    "category": "SMG",
+    "tier": "Deluxe",
+    "collection": "Tigris",
+    "image": "https://media.valorant-api.com/weaponskins/910991b7-40de-183d-12ea-d99e67cfa910/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "spectre",
+      "tigris",
+      "deluxe",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-161",
+    "uuid": "97a798d7-4372-e173-f58c-b5a8e0a8a1bb",
+    "name": "Yoonseul Spectre",
+    "weapon": "Spectre",
+    "category": "SMG",
+    "tier": "Select",
+    "collection": "Yoonseul",
+    "image": "https://media.valorant-api.com/weaponskins/97a798d7-4372-e173-f58c-b5a8e0a8a1bb/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "spectre",
+      "yoonseul",
+      "select",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-162",
+    "uuid": "cebd9a89-4ef1-48fa-6c4e-6bbc1cdd1be8",
+    "name": "Composite Stinger",
+    "weapon": "Stinger",
+    "category": "SMG",
+    "tier": "Deluxe",
+    "collection": "Composite",
+    "image": "https://media.valorant-api.com/weaponskins/cebd9a89-4ef1-48fa-6c4e-6bbc1cdd1be8/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "stinger",
+      "composite",
+      "deluxe",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-163",
+    "uuid": "8fe5ebbc-4ce7-a248-9766-288441706e0a",
+    "name": "Ego Stinger",
+    "weapon": "Stinger",
+    "category": "SMG",
+    "tier": "Premium",
+    "collection": "Ego",
+    "image": "https://media.valorant-api.com/weaponskins/8fe5ebbc-4ce7-a248-9766-288441706e0a/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "stinger",
+      "ego",
+      "premium",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-164",
+    "uuid": "7fa8b218-4943-e745-f62f-a9b666bdc10b",
+    "name": "Overdrive Stinger",
+    "weapon": "Stinger",
+    "category": "SMG",
+    "tier": "Exclusive",
+    "collection": "Overdrive",
+    "image": "https://media.valorant-api.com/weaponskins/7fa8b218-4943-e745-f62f-a9b666bdc10b/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "stinger",
+      "overdrive",
+      "exclusive",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-165",
+    "uuid": "282c15e6-4372-2f18-9143-2d9cdd942c4c",
+    "name": "RGX 11z Pro Stinger",
+    "weapon": "Stinger",
+    "category": "SMG",
+    "tier": "Exclusive",
+    "collection": "RGX 11z Pro",
+    "image": "https://media.valorant-api.com/weaponskins/282c15e6-4372-2f18-9143-2d9cdd942c4c/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 5
+    },
+    "tags": [
+      "stinger",
+      "rgx 11z pro",
+      "exclusive",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-166",
+    "uuid": "8fb27bb1-4080-581d-bcd3-53ae01861654",
+    "name": "Sovereign Stinger",
+    "weapon": "Stinger",
+    "category": "SMG",
+    "tier": "Premium",
+    "collection": "Sovereign",
+    "image": "https://media.valorant-api.com/weaponskins/8fb27bb1-4080-581d-bcd3-53ae01861654/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "stinger",
+      "sovereign",
+      "premium",
+      "smg"
+    ]
+  },
+  {
+    "id": "skin-167",
+    "uuid": "6f3a2a08-4f32-dbdc-8dca-628a5c840052",
+    "name": ".EXE Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": ".EXE",
+    "image": "https://media.valorant-api.com/weaponskins/6f3a2a08-4f32-dbdc-8dca-628a5c840052/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "vandal",
+      ".exe",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-168",
+    "uuid": "6191bb0b-456f-1a3e-df13-cdb0c1b8b1e4",
+    "name": "Aristocrat Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Aristocrat",
+    "image": "https://media.valorant-api.com/weaponskinlevels/9ff1a0e6-4f74-0e6d-9117-de8683db4eb5/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "vandal",
+      "aristocrat",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-169",
+    "uuid": "1eb7639f-4e90-5b5b-9f53-a792103d6f29",
+    "name": "Cavalier Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Cavalier",
+    "image": "https://media.valorant-api.com/weaponskins/1eb7639f-4e90-5b5b-9f53-a792103d6f29/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "vandal",
+      "cavalier",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-170",
+    "uuid": "e06fd704-4171-b5ea-5028-d3befb62107d",
+    "name": "CYRAX Vandal",
     "weapon": "Vandal",
     "category": "Rifle",
     "tier": "Exclusive",
-    "collection": "Ruination",
-    "image": "https://media.valorant-api.com/weaponskins/4034293f-45b0-c6e9-b69e-50a3161ce27a/displayicon.png",
-    "details": { "chromasCount": 4, "levelsCount": 4 },
-    "tags": ["vandal", "ruination", "exclusive"]
+    "collection": "CYRAX",
+    "image": "https://media.valorant-api.com/weaponskins/e06fd704-4171-b5ea-5028-d3befb62107d/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "vandal",
+      "cyrax",
+      "exclusive",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-171",
+    "uuid": "59032dea-4759-1768-74c9-3796a69a0e32",
+    "name": "EX.O Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Exclusive",
+    "collection": "EX.O",
+    "image": "https://media.valorant-api.com/weaponskins/59032dea-4759-1768-74c9-3796a69a0e32/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "vandal",
+      "ex.o",
+      "exclusive",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-172",
+    "uuid": "f7f63b78-4b12-b21e-a0e7-6bafbad81509",
+    "name": "Hivemind Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Hivemind",
+    "image": "https://media.valorant-api.com/weaponskins/f7f63b78-4b12-b21e-a0e7-6bafbad81509/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "vandal",
+      "hivemind",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-173",
+    "uuid": "1bac9c87-45f6-ee1c-7f12-56a3e2658478",
+    "name": "Keys to Elysium Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Keys to Elysium",
+    "image": "https://media.valorant-api.com/weaponskins/1bac9c87-45f6-ee1c-7f12-56a3e2658478/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "vandal",
+      "keys to elysium",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-174",
+    "uuid": "b3a65992-469c-bab8-736e-49bbda91c650",
+    "name": "Monstrocity Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Select",
+    "collection": "Monstrocity",
+    "image": "https://media.valorant-api.com/weaponskins/b3a65992-469c-bab8-736e-49bbda91c650/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "vandal",
+      "monstrocity",
+      "select",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-175",
+    "uuid": "2ef9ee97-4735-e7d9-069f-fb80541468b5",
+    "name": "ORA by OneTap Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Ultra",
+    "collection": "ORA by OneTap",
+    "image": "https://media.valorant-api.com/weaponskins/2ef9ee97-4735-e7d9-069f-fb80541468b5/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 5
+    },
+    "tags": [
+      "vandal",
+      "ora by onetap",
+      "ultra",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-176",
+    "uuid": "a70fd508-44ea-8de3-3b30-d3a7eb9db42e",
+    "name": "Primordium Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Exclusive",
+    "collection": "Primordium",
+    "image": "https://media.valorant-api.com/weaponskins/a70fd508-44ea-8de3-3b30-d3a7eb9db42e/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 4
+    },
+    "tags": [
+      "vandal",
+      "primordium",
+      "exclusive",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-177",
+    "uuid": "e524db84-4470-2df6-b34a-778a83ac26e0",
+    "name": "Sandswept Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Sandswept",
+    "image": "https://media.valorant-api.com/weaponskins/e524db84-4470-2df6-b34a-778a83ac26e0/displayicon.png",
+    "details": {
+      "chromasCount": 4,
+      "levelsCount": 1
+    },
+    "tags": [
+      "vandal",
+      "sandswept",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-178",
+    "uuid": "87fb2de6-4ead-37a5-c168-5ab3cd684517",
+    "name": "Sky Reaper Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Sky Reaper",
+    "image": "https://media.valorant-api.com/weaponskins/87fb2de6-4ead-37a5-c168-5ab3cd684517/displayicon.png",
+    "details": {
+      "chromasCount": 3,
+      "levelsCount": 1
+    },
+    "tags": [
+      "vandal",
+      "sky reaper",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-179",
+    "uuid": "25980352-4407-60ff-eb27-058c1ea696cc",
+    "name": "Team Ace Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Team Ace",
+    "image": "https://media.valorant-api.com/weaponskins/25980352-4407-60ff-eb27-058c1ea696cc/displayicon.png",
+    "details": {
+      "chromasCount": 1,
+      "levelsCount": 1
+    },
+    "tags": [
+      "vandal",
+      "team ace",
+      "deluxe",
+      "rifle"
+    ]
+  },
+  {
+    "id": "skin-180",
+    "uuid": "7f26d04c-44fb-1d65-16f0-4f827686d72b",
+    "name": "Verdant Cafe Vandal",
+    "weapon": "Vandal",
+    "category": "Rifle",
+    "tier": "Deluxe",
+    "collection": "Verdant Cafe",
+    "image": "https://media.valorant-api.com/weaponskins/7f26d04c-44fb-1d65-16f0-4f827686d72b/displayicon.png",
+    "details": {
+      "chromasCount": 3,
+      "levelsCount": 1
+    },
+    "tags": [
+      "vandal",
+      "verdant cafe",
+      "deluxe",
+      "rifle"
+    ]
   }
 ]
