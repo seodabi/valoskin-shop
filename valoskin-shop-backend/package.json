@@ -1,7 +1,7 @@
 {
   "name": "valoskin-shop-backend",
   "version": "1.0.0",
-  "description": "ValoSkin Shop - Express Backend Application for WEB700 Project Part 2",
+  "description": "ValoSkin Shop - Express + Sequelize + Neon PostgreSQL backend for WEB700",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -12,6 +12,8 @@
     "express": "^4.18.2",
     "ejs": "^3.1.9",
     "pg": "^8.11.3",
-    "dotenv": "^16.4.5"
+    "dotenv": "^16.4.5",
+    "sequelize": "^6.37.3",
+    "pg-hstore": "^2.3.4"
   }
 }

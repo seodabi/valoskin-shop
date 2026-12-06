@@ -1,7 +1,8 @@
 require('dotenv').config();
 const express = require('express');
 const path = require('path');
-const Skin = require('./models/skinModel');
+const sequelize = require('./db');
+const Skin = require('./models/skinModel'); // data functions built on the Sequelize Skin model
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -206,6 +207,15 @@ app.use((err, req, res, next) => {
     res.status(500).send('Something went wrong on the server.');
 });
 
-app.listen(PORT, () => {
-    console.log(`Server is running at http://localhost:${PORT}`);
-});
+// Check the Neon connection first, then start the server
+sequelize.authenticate()
+    .then(() => {
+        console.log('Connected to Neon PostgreSQL (Sequelize)');
+        app.listen(PORT, () => {
+            console.log(`Server is running at http://localhost:${PORT}`);
+        });
+    })
+    .catch(err => {
+        console.error('Could not connect to the database:', err.message);
+        process.exit(1);
+    });

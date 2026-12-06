@@ -1,9 +1,13 @@
-// Database connection (Neon PostgreSQL)
+// Sequelize connection to Neon PostgreSQL
 require('dotenv').config();
-const { Pool } = require('pg');
+const { Sequelize } = require('sequelize');
 
-const pool = new Pool({
-    connectionString: process.env.DATABASE_URL
+const sequelize = new Sequelize(process.env.DATABASE_URL, {
+    dialect: 'postgres',
+    logging: false,
+    dialectOptions: {
+        ssl: { require: true, rejectUnauthorized: false } // Neon requires SSL
+    }
 });
 
-module.exports = pool;
+module.exports = sequelize;

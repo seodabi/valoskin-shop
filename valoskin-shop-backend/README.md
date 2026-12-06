@@ -1,4 +1,4 @@
-# ValoSkin Shop - WEB700 Backend (Express + Neon PostgreSQL)
+# ValoSkin Shop - WEB700 Backend (Express + Sequelize + Neon PostgreSQL)
 
 ## Course & Project Information
 - **Course:** WEB700 - Web Programming
@@ -15,7 +15,8 @@ An Express.js backend for browsing, searching and managing Valorant weapon skins
 - `tier` comes from the API's content-tiers data (Select, Deluxe, Premium, Exclusive, Ultra), `collection` from the API's themes data, and `category` from the weapon's category (Rifle, Sidearm, Sniper, SMG, Shotgun, Heavy, Melee). Standard / "Random Favorite" skins and skins with no tier or collection are left out.
 - Target size: 150-200 records.
 
-## Database (Neon PostgreSQL)
+## Database (Neon PostgreSQL + Sequelize)
+- The `Skin` Sequelize model (`models/Skin.js`) maps to the `skins` table (`chromasCount` -> `chromas_count`, `levelsCount` -> `levels_count`, `tags` is a text array, no timestamps). `models/skinModel.js` holds the functions the routes call (`findAll`, `findByPk`, `create`, `update`, `destroy`, and a search using `Op.iLike`). `db.js` creates the Sequelize connection from `DATABASE_URL`.
 - Table `skins` (see `sql/schema.sql`): `id` (serial primary key), `uuid`, `name`, `weapon`, `category`, `tier`, `collection`, `image`, `chromas_count`, `levels_count`, `tags` (text array).
 - `npm run import-data` creates the table and copies `data/skins.json` into it. It empties the table first, so running it twice never creates duplicates.
 - The connection string is stored in `DATABASE_URL` (a local `.env` file, or Render's Environment settings). It is never committed to GitHub. See `.env.example`.
@@ -24,7 +25,8 @@ An Express.js backend for browsing, searching and managing Valorant weapon skins
 ```
 valoskin-shop-backend/
 ├── data/skins.json
-├── models/skinModel.js
+├── models/Skin.js          (Sequelize model)
+├── models/skinModel.js     (database functions used by the routes)
 ├── sql/schema.sql
 ├── db.js
 ├── .env.example
