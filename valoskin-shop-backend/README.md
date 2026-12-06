@@ -1,4 +1,4 @@
-# ValoSkin Shop - WEB700 Project Part 2 Backend
+# ValoSkin Shop - WEB700 Backend (Express + Neon PostgreSQL)
 
 ## Course & Project Information
 - **Course:** WEB700 - Web Programming
@@ -6,7 +6,7 @@
 - **Project Title:** ValoSkin Shop Express Backend
 
 ## Project Description
-An Express.js backend for browsing and searching Valorant weapon skins. Every route reads from the prepared **local dataset** (`data/skins.json`). The server does not call any external API while running. It serves JSON API endpoints and EJS pages.
+An Express.js backend for browsing, searching and managing Valorant weapon skins. The cleaned local dataset (`data/skins.json`, 180 skins) is imported once into a **Neon PostgreSQL** `skins` table, and every route reads and writes that table. The server does not call the Valorant API while running. It serves JSON API endpoints and EJS pages.
 
 ## Dataset
 - File: `data/skins.json`
@@ -15,10 +15,19 @@ An Express.js backend for browsing and searching Valorant weapon skins. Every ro
 - `tier` comes from the API's content-tiers data (Select, Deluxe, Premium, Exclusive, Ultra), `collection` from the API's themes data, and `category` from the weapon's category (Rifle, Sidearm, Sniper, SMG, Shotgun, Heavy, Melee). Standard / "Random Favorite" skins and skins with no tier or collection are left out.
 - Target size: 150-200 records.
 
+## Database (Neon PostgreSQL)
+- Table `skins` (see `sql/schema.sql`): `id` (serial primary key), `uuid`, `name`, `weapon`, `category`, `tier`, `collection`, `image`, `chromas_count`, `levels_count`, `tags` (text array).
+- `npm run import-data` creates the table and copies `data/skins.json` into it. It empties the table first, so running it twice never creates duplicates.
+- The connection string is stored in `DATABASE_URL` (a local `.env` file, or Render's Environment settings). It is never committed to GitHub. See `.env.example`.
+
 ## Folder Structure
 ```
 valoskin-shop-backend/
 ├── data/skins.json
+├── models/skinModel.js
+├── sql/schema.sql
+├── db.js
+├── .env.example
 ├── postman/ValoSkin-Part2.postman_collection.json
 ├── public/css/style.css
 ├── scripts/buildDataset.js
@@ -30,9 +39,12 @@ valoskin-shop-backend/
 
 ## How to Run
 1. `npm install`
-2. (Only to regenerate the dataset) `npm run build-data`
-3. `npm start`
-4. Open `http://localhost:3000`
+2. Copy `.env.example` to `.env` and paste your Neon connection string as `DATABASE_URL`.
+3. `npm run import-data` (once, to fill the database)
+4. `npm start`
+5. Open `http://localhost:3000`
+
+To rebuild `data/skins.json` from the Valorant API (optional): `npm run build-data`, then `npm run import-data` again.
 
 ## Routes
 
@@ -48,15 +60,17 @@ valoskin-shop-backend/
 | Method | Route | Description |
 |---|---|---|
 | GET | `/api/skins` | All skins |
-| GET | `/api/skins/:id` | One skin by id, or 404 `{ success: false, message: "Skin not found" }` |
+| GET | `/api/skins/:id` | One skin by numeric id. Invalid id returns 400, unknown id returns 404 `{ success: false, message: "Skin not found" }` |
 | GET | `/api/search?keyword=value` | Searches name, weapon, collection, tier, category and tags. Missing/invalid keyword returns 400. No matches returns 200 with `count: 0` and a message. |
+
+| POST | `/api/skins` | Creates a skin. Required: `name`, `weapon`, `category`, `tier` (Select, Deluxe, Premium, Exclusive or Ultra), `collection`. Optional: `image`, `details.chromasCount`, `details.levelsCount`, `tags`. Returns 201, or 400 with a list of errors. |
+| PUT | `/api/skins/:id` | Updates a skin (same body and validation as POST). Returns 404 if the id does not exist. |
+| DELETE | `/api/skins/:id` | Deletes a skin. Returns 404 if the id does not exist. |
 
 Unknown routes return a 404 page (HTML) or a 404 JSON message (`/api/...`).
 
-## Testing with Postman
+## Testing with Postman (all routes, including CRUD)
 1. Start the server with `npm start`.
 2. In Postman, choose Import and select `postman/ValoSkin-Part2.postman_collection.json`.
-3. The collection uses a `baseUrl` variable (`http://localhost:3000`). Run the whole collection with the Collection Runner. Every request has test scripts that check the status code and response.
+3. The collection uses a `baseUrl` variable (`http://localhost:3000`). Run the whole collection with the Collection Runner. Every request has test scripts that check the status code and response. Run folder 3 (CRUD) in order: it creates a skin, updates it, then deletes it, so the database ends up unchanged.
 
-## Next Step
-Migrate the cleaned dataset into Neon PostgreSQL and add CRUD operations for weapon skins.

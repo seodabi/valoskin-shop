@@ -1,12 +1,12 @@
 {
   "info": {
-    "name": "ValoSkin Shop - Part 2",
+    "name": "ValoSkin Shop - Part 2 and 3",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "description": "Tests for every Express route in the ValoSkin Shop backend. Start the server (npm start) before running."
+    "description": "Tests for every route of the ValoSkin Shop backend (Express + Neon PostgreSQL). Start the server (npm start) first. Run folder 3 in order: it creates a skin, updates it, then deletes it, so the database ends up unchanged."
   },
   "item": [
     {
-      "name": "HTML routes",
+      "name": "1 - HTML routes",
       "item": [
         {
           "name": "GET / (home)",
@@ -271,7 +271,7 @@
       ]
     },
     {
-      "name": "JSON API routes",
+      "name": "2 - JSON API read and search",
       "item": [
         {
           "name": "GET /api/skins",
@@ -284,7 +284,8 @@
                   "pm.test('Status is 200', () => pm.response.to.have.status(200));",
                   "const j = pm.response.json();",
                   "pm.test('success true', () => pm.expect(j.success).to.eql(true));",
-                  "pm.test('count matches data length', () => pm.expect(j.count).to.eql(j.data.length));"
+                  "pm.test('count matches data length', () => pm.expect(j.count).to.eql(j.data.length));",
+                  "pm.test('150-200 records', () => pm.expect(j.count).to.be.within(150, 200));"
                 ]
               }
             }
@@ -313,7 +314,7 @@
                 "type": "text/javascript",
                 "exec": [
                   "pm.test('Status is 200', () => pm.response.to.have.status(200));",
-                  "pm.test('Returns skin-001', () => pm.expect(pm.response.json().data.id).to.eql('skin-001'));"
+                  "pm.test('Returns skin 1', () => pm.expect(pm.response.json().data.id).to.eql(1));"
                 ]
               }
             }
@@ -322,14 +323,14 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/api/skins/skin-001",
+              "raw": "{{baseUrl}}/api/skins/1",
               "host": [
                 "{{baseUrl}}"
               ],
               "path": [
                 "api",
                 "skins",
-                "skin-001"
+                "1"
               ]
             }
           }
@@ -352,14 +353,43 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/api/skins/does-not-exist",
+              "raw": "{{baseUrl}}/api/skins/99999",
               "host": [
                 "{{baseUrl}}"
               ],
               "path": [
                 "api",
                 "skins",
-                "does-not-exist"
+                "99999"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/skins/:id (invalid id)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 400', () => pm.response.to.have.status(400));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/skins/abc",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "skins",
+                "abc"
               ]
             }
           }
@@ -492,12 +522,314 @@
           }
         }
       ]
+    },
+    {
+      "name": "3 - CRUD (run in order)",
+      "item": [
+        {
+          "name": "POST /api/skins - create",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 201', () => pm.response.to.have.status(201));",
+                  "const j = pm.response.json();",
+                  "pm.test('Skin created with an id', () => pm.expect(j.data.id).to.be.a('number'));",
+                  "pm.collectionVariables.set('newSkinId', j.data.id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/skins",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "skins"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Postman Test Vandal\",\n  \"weapon\": \"Vandal\",\n  \"category\": \"Rifle\",\n  \"tier\": \"Premium\",\n  \"collection\": \"Postman Test\",\n  \"image\": \"https://media.valorant-api.com/weapons/vandal/displayicon.png\",\n  \"details\": {\n    \"chromasCount\": 2,\n    \"levelsCount\": 3\n  },\n  \"tags\": [\n    \"vandal\",\n    \"test\"\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/skins/:id - read the new skin",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Name matches', () => pm.expect(pm.response.json().data.name).to.eql('Postman Test Vandal'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/skins/{{newSkinId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "skins",
+                "{{newSkinId}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/skins - invalid data (validation)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 400', () => pm.response.to.have.status(400));",
+                  "pm.test('Lists errors', () => pm.expect(pm.response.json().errors.length).to.be.above(0));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/skins",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "skins"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"\",\n  \"tier\": \"Legendary\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "PUT /api/skins/:id - update",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Updated', () => { const d = pm.response.json().data; pm.expect(d.name).to.eql('Postman Test Vandal UPDATED'); pm.expect(d.tier).to.eql('Exclusive'); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/skins/{{newSkinId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "skins",
+                "{{newSkinId}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Postman Test Vandal UPDATED\",\n  \"weapon\": \"Vandal\",\n  \"category\": \"Rifle\",\n  \"tier\": \"Exclusive\",\n  \"collection\": \"Postman Test\",\n  \"image\": \"https://media.valorant-api.com/weapons/vandal/displayicon.png\",\n  \"details\": {\n    \"chromasCount\": 2,\n    \"levelsCount\": 3\n  },\n  \"tags\": [\n    \"vandal\",\n    \"test\"\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "PUT /api/skins/:id - not found",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 404', () => pm.response.to.have.status(404));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/skins/99999",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "skins",
+                "99999"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Postman Test Vandal UPDATED\",\n  \"weapon\": \"Vandal\",\n  \"category\": \"Rifle\",\n  \"tier\": \"Exclusive\",\n  \"collection\": \"Postman Test\",\n  \"image\": \"https://media.valorant-api.com/weapons/vandal/displayicon.png\",\n  \"details\": {\n    \"chromasCount\": 2,\n    \"levelsCount\": 3\n  },\n  \"tags\": [\n    \"vandal\",\n    \"test\"\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "DELETE /api/skins/:id - delete",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+                  "pm.test('Deleted message', () => pm.expect(pm.response.json().message).to.eql('Skin deleted'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/skins/{{newSkinId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "skins",
+                "{{newSkinId}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/skins/:id - gone after delete",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 404', () => pm.response.to.have.status(404));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/skins/{{newSkinId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "skins",
+                "{{newSkinId}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "DELETE /api/skins/:id - not found",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status is 404', () => pm.response.to.have.status(404));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/skins/99999",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "skins",
+                "99999"
+              ]
+            }
+          }
+        }
+      ]
     }
   ],
   "variable": [
     {
       "key": "baseUrl",
       "value": "http://localhost:3000"
+    },
+    {
+      "key": "newSkinId",
+      "value": ""
     }
   ]
 }
