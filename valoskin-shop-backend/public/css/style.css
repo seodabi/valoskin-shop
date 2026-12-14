@@ -157,3 +157,16 @@ footer {
     margin-top: 20px;
     font-size: 16px;
 }
+
+/* ---------- Part 3: prices, login and CRUD forms ---------- */
+.price { color: #ff4655 !important; font-weight: bold; }
+.actions { display: flex; gap: 10px; margin-top: 12px; }
+.btn { display: inline-block; padding: 8px 16px; background: #ff4655; color: #fff; border: 0; border-radius: 4px; cursor: pointer; text-decoration: none; font-weight: bold; }
+.btn-danger { background: #8b1e2a; }
+.logout-form { display: inline; margin-left: 20px; }
+.logout-form button { background: none; border: 1px solid #555; color: #ccc; border-radius: 4px; padding: 4px 10px; cursor: pointer; }
+.stack-form { display: flex; flex-direction: column; gap: 12px; max-width: 480px; margin-top: 20px; }
+.stack-form label { display: flex; flex-direction: column; gap: 4px; }
+.stack-form input, .stack-form select, .search-form select { padding: 9px 12px; background: #1a1a1a; color: #fff; border: 1px solid #333; border-radius: 4px; }
+.stack-form a { color: #ccc; }
+header, header nav, .search-form { flex-wrap: wrap; }

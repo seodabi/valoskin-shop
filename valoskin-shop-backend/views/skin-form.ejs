@@ -1,0 +1,32 @@
+<%- include('partials/header') %>
+<h2><%= title %></h2>
+
+<% if (errors.length) { %>
+    <div class="error-msg"><% errors.forEach(e => { %><p><%= e %></p><% }) %></div>
+<% } %>
+
+<form action="<%= action %>" method="POST" class="stack-form">
+    <label>Name <input type="text" name="name" maxlength="100" value="<%= skin.name || '' %>"></label>
+    <label>Weapon <input type="text" name="weapon" maxlength="100" value="<%= skin.weapon || '' %>"></label>
+    <label>Category
+        <select name="category">
+            <option value="">Choose...</option>
+            <% CATEGORIES.forEach(c => { %><option value="<%= c %>" <%= c === skin.category ? 'selected' : '' %>><%= c %> (default <%= PRICES[c] %> VP)</option><% }) %>
+        </select>
+    </label>
+    <label>Tier
+        <select name="tier">
+            <option value="">Choose...</option>
+            <% TIERS.forEach(t => { %><option value="<%= t %>" <%= t === skin.tier ? 'selected' : '' %>><%= t %></option><% }) %>
+        </select>
+    </label>
+    <label>Collection <input type="text" name="collection" maxlength="100" value="<%= skin.collection || '' %>"></label>
+    <label>Price in VP (empty = category price) <input type="number" name="price" min="0" max="100000" value="<%= skin.price === undefined ? '' : skin.price %>"></label>
+    <label>Image link <input type="text" name="image" maxlength="500" value="<%= skin.image || '' %>"></label>
+    <label>Chromas <input type="number" name="chromasCount" min="0" max="100" value="<%= skin.chromasCount === undefined ? '' : skin.chromasCount %>"></label>
+    <label>Levels <input type="number" name="levelsCount" min="0" max="100" value="<%= skin.levelsCount === undefined ? '' : skin.levelsCount %>"></label>
+    <label>Tags (separated by commas) <input type="text" name="tags" value="<%= skin.tags || '' %>"></label>
+    <button type="submit" class="btn">Save</button>
+    <a href="/skins">Cancel</a>
+</form>
+<%- include('partials/footer') %>

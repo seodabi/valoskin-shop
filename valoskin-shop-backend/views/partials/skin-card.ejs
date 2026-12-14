@@ -1,0 +1,18 @@
+<div class="skin-card">
+    <img src="<%= skin.image || 'https://media.valorant-api.com/weapons/vandal/displayicon.png' %>" alt="<%= skin.name %>" onerror="this.onerror=null; this.src='https://media.valorant-api.com/weapons/vandal/displayicon.png';">
+    <h3><%= skin.name %></h3>
+    <p class="price"><%= skin.price %> VP</p>
+    <p><strong>Weapon:</strong> <%= skin.weapon %> (<%= skin.category %>)</p>
+    <p><strong>Collection:</strong> <%= skin.collection %></p>
+    <p><strong>Tier:</strong> <%= skin.tier %></p>
+    <p><strong>Chromas:</strong> <%= skin.details.chromasCount %> | <strong>Levels:</strong> <%= skin.details.levelsCount %></p>
+    <div class="tags">
+        <% skin.tags.forEach(tag => { %><span class="tag">#<%= tag %></span><% }) %>
+    </div>
+    <% if (user) { %>
+        <div class="actions">
+            <a class="btn" href="/skins/<%= skin.id %>/edit">Edit</a>
+            <a class="btn btn-danger" href="/skins/<%= skin.id %>/delete">Delete</a>
+        </div>
+    <% } %>
+</div>

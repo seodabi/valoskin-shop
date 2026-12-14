@@ -13,6 +13,7 @@ function toSkin(row) {
         weapon: s.weapon,
         category: s.category,
         tier: s.tier,
+        price: s.price,
         collection: s.collection,
         image: s.image,
         details: { chromasCount: s.chromasCount, levelsCount: s.levelsCount },
@@ -20,9 +21,12 @@ function toSkin(row) {
     };
 }
 
-// READ all  ->  SELECT * FROM skins ORDER BY id
-async function getAll() {
-    const rows = await Skin.findAll({ order: [['id', 'ASC']] });
+// READ all  ->  SELECT * FROM skins [WHERE category = ? AND tier = ?] ORDER BY id
+async function getAll(filters = {}) {
+    const where = {};
+    if (filters.category) where.category = filters.category;
+    if (filters.tier) where.tier = filters.tier;
+    const rows = await Skin.findAll({ where, order: [['id', 'ASC']] });
     return rows.map(toSkin);
 }
 
@@ -66,6 +70,7 @@ async function create(s) {
         weapon: s.weapon,
         category: s.category,
         tier: s.tier,
+        price: s.price,
         collection: s.collection,
         image: s.image,
         chromasCount: s.chromasCount,
@@ -84,6 +89,7 @@ async function update(id, s) {
         weapon: s.weapon,
         category: s.category,
         tier: s.tier,
+        price: s.price,
         collection: s.collection,
         image: s.image,
         chromasCount: s.chromasCount,

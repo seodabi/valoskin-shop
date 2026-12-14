@@ -1,90 +1,90 @@
 require('dotenv').config();
 const express = require('express');
 const path = require('path');
+const session = require('express-session');
+const PgSession = require('connect-pg-simple')(session);
+const { Pool } = require('pg');
+
 const sequelize = require('./db');
 const Skin = require('./models/skinModel'); // data functions built on the Sequelize Skin model
+const User = require('./models/User');
+const { PRICES, CATEGORIES } = require('./lib/pricing');
+const { TIERS, validateKeyword, parseId, validateSkin, formToSkin, match } = require('./lib/validation');
+const { requireLogin } = require('./lib/auth');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+const isProduction = process.env.NODE_ENV === 'production';
 
-if (!process.env.DATABASE_URL) {
-    console.error('DATABASE_URL is missing. Add it to your .env file (local) or Render Environment settings.');
-    process.exit(1);
+if (!process.env.SESSION_SECRET) {
+    throw new Error('SESSION_SECRET is missing. Add it to your .env file or to the hosting Environment Variables.');
 }
 
 // ---------- Setup ----------
+app.engine('ejs', require('ejs').__express); // explicit require so Vercel includes EJS
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
+app.set('trust proxy', 1);                   // Vercel/Render sit in front of the app (needed for secure cookies)
 app.use(express.static(path.join(__dirname, 'public')));
 app.use(express.urlencoded({ extended: true })); // HTML form posts -> req.body
 app.use(express.json());                         // JSON bodies (Postman)
 
+// Sessions are stored in PostgreSQL, so a login still works on serverless hosting
+app.use(session({
+    store: new PgSession({
+        pool: new Pool({ connectionString: process.env.DATABASE_URL, ssl: sequelize.sslOption })
+    }),
+    secret: process.env.SESSION_SECRET,
+    resave: false,
+    saveUninitialized: false,
+    cookie: {
+        httpOnly: true,          // page scripts cannot read the cookie
+        sameSite: 'lax',         // other websites cannot submit our forms with your cookie
+        secure: isProduction,    // HTTPS only on the live site
+        maxAge: 1000 * 60 * 60   // 1 hour
+    }
+}));
+
+// Make these available in every EJS page
+app.use((req, res, next) => {
+    res.locals.user = req.session.user || null;
+    res.locals.path = req.path;
+    next();
+});
+
 // Express 4 does not catch errors in async routes by itself, so wrap them.
 const wrap = fn => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
 
-// ---------- Validation helpers ----------
-const TIERS = ['Select', 'Deluxe', 'Premium', 'Exclusive', 'Ultra'];
+// Start a fresh session after login (prevents session fixation)
+const startSession = (req, user) => new Promise((resolve, reject) => {
+    req.session.regenerate(err => {
+        if (err) return reject(err);
+        req.session.user = user;
+        req.session.save(saveErr => (saveErr ? reject(saveErr) : resolve()));
+    });
+});
 
-// Search keyword: required, 2-50 characters. Returns an error message or null.
-function validateKeyword(keyword) {
-    if (typeof keyword !== 'string' || keyword.trim() === '') return 'Please enter a keyword to search.';
-    if (keyword.trim().length < 2) return 'Keyword must be at least 2 characters long.';
-    if (keyword.trim().length > 50) return 'Keyword must be 50 characters or fewer.';
-    return null;
+const endSession = req => new Promise((resolve, reject) => {
+    req.session.destroy(err => (err ? reject(err) : resolve()));
+});
+
+const errorPage = (res, status, message) => res.status(status).render('error', { title: 'Error', status, message });
+
+function renderSkinForm(res, status, { skin, errors = [], id = null }) {
+    res.status(status).render('skin-form', {
+        title: id ? 'Edit Skin' : 'Add Skin',
+        action: id ? `/skins/${id}/edit` : '/skins',
+        skin, errors, CATEGORIES, TIERS, PRICES
+    });
 }
 
-// :id in the URL must be a positive whole number
-function parseId(value) {
-    return /^\d+$/.test(value) && Number(value) > 0 && Number(value) <= 2147483647 ? Number(value) : null;
-}
-
-// Validates the body for POST / PUT. Returns { errors, value }.
-function validateSkin(body) {
-    const errors = [];
-    const b = body || {};
-    const value = {};
-
-    ['name', 'weapon', 'category', 'collection'].forEach(field => {
-        const v = typeof b[field] === 'string' ? b[field].trim() : '';
-        if (!v) errors.push(`${field} is required.`);
-        else if (v.length > 100) errors.push(`${field} must be 100 characters or fewer.`);
-        value[field] = v;
-    });
-
-    const tier = typeof b.tier === 'string' ? b.tier.trim() : '';
-    const matchedTier = TIERS.find(t => t.toLowerCase() === tier.toLowerCase());
-    if (!matchedTier) errors.push(`tier must be one of: ${TIERS.join(', ')}.`);
-    value.tier = matchedTier || tier;
-
-    if (b.image === undefined || b.image === null || b.image === '') {
-        value.image = '';
-    } else if (typeof b.image !== 'string' || b.image.length > 500) {
-        errors.push('image must be text of 500 characters or fewer.');
-    } else {
-        value.image = b.image.trim();
-    }
-
-    const details = b.details && typeof b.details === 'object' ? b.details : {};
-    ['chromasCount', 'levelsCount'].forEach(key => {
-        const raw = details[key] !== undefined ? details[key] : (b[key] !== undefined ? b[key] : 0);
-        if (!Number.isInteger(raw) || raw < 0) {
-            errors.push(`${key} must be a whole number of 0 or more.`);
-            value[key] = 0;
-        } else {
-            value[key] = raw;
-        }
-    });
-
-    if (b.tags === undefined || b.tags === null) {
-        value.tags = [];
-    } else if (!Array.isArray(b.tags) || b.tags.some(t => typeof t !== 'string')) {
-        errors.push('tags must be a list of text values.');
-        value.tags = [];
-    } else {
-        value.tags = b.tags.map(t => t.trim().toLowerCase()).filter(Boolean);
-    }
-
-    return { errors, value };
+// Finds the skin for an HTML page, or sends the right error page and returns null
+async function findForPage(req, res) {
+    const id = parseId(req.params.id);
+    if (!id) { errorPage(res, 400, 'Skin id must be a positive whole number.'); return null; }
+    const skin = await Skin.getById(id);
+    if (!skin) { errorPage(res, 404, 'Skin not found'); return null; }
+    return skin;
 }
 
 // ---------- HTML (EJS) routes ----------
@@ -92,8 +92,15 @@ app.get('/', wrap(async (req, res) => {
     res.render('index', { title: 'ValoSkin Shop - Home', total: await Skin.count() });
 }));
 
+// Catalog, with optional filters: /skins?category=Rifle&tier=Premium
 app.get('/skins', wrap(async (req, res) => {
-    res.render('skins', { title: 'Skins Catalog', skins: await Skin.getAll() });
+    const category = match(CATEGORIES, req.query.category) || '';
+    const tier = match(TIERS, req.query.tier) || '';
+    res.render('skins', {
+        title: 'Skins Catalog',
+        skins: await Skin.getAll({ category, tier }),
+        category, tier, CATEGORIES, TIERS
+    });
 }));
 
 app.get('/search', (req, res) => {
@@ -104,28 +111,106 @@ app.get('/search', (req, res) => {
 app.post('/search', wrap(async (req, res) => {
     const keyword = req.body && req.body.keyword;
     const error = validateKeyword(keyword);
+    const searchTerm = typeof keyword === 'string' ? keyword.trim() : '';
 
-    if (error) {
-        return res.status(400).render('search', {
-            title: 'Search Skins',
-            searched: false,
-            searchTerm: typeof keyword === 'string' ? keyword : '',
-            error,
-            skins: []
-        });
-    }
-
-    const searchTerm = keyword.trim();
-    res.render('search', {
+    res.status(error ? 400 : 200).render('search', {
         title: 'Search Skins',
-        searched: true,
+        searched: !error,
         searchTerm,
-        error: null,
-        skins: await Skin.search(searchTerm)
+        error,
+        skins: error ? [] : await Skin.search(searchTerm)
     });
 }));
 
+// Login / logout
+app.get('/login', (req, res) => {
+    res.render('login', { title: 'Log In', error: null, username: '' });
+});
+
+app.post('/login', wrap(async (req, res) => {
+    const { username, password } = req.body || {};
+    const user = await User.verify(username, password);
+    if (!user) {
+        return res.status(401).render('login', {
+            title: 'Log In',
+            error: 'Wrong username or password.',
+            username: typeof username === 'string' ? username : ''
+        });
+    }
+    await startSession(req, user);
+    res.redirect('/skins');
+}));
+
+app.post('/logout', wrap(async (req, res) => {
+    await endSession(req);
+    res.clearCookie('connect.sid');
+    res.redirect('/');
+}));
+
+// CREATE (form) - "/skins/new" must be logged in
+app.get('/skins/new', requireLogin, (req, res) => {
+    renderSkinForm(res, 200, { skin: {} });
+});
+
+app.post('/skins', requireLogin, wrap(async (req, res) => {
+    const input = formToSkin(req.body);
+    const { errors, value } = validateSkin(input);
+    if (errors.length) return renderSkinForm(res, 400, { skin: req.body, errors });
+
+    await Skin.create(value);
+    res.redirect('/skins');
+}));
+
+// UPDATE (form). HTML forms can only send GET and POST, so we use POST here.
+app.get('/skins/:id/edit', requireLogin, wrap(async (req, res) => {
+    const skin = await findForPage(req, res);
+    if (!skin) return;
+    renderSkinForm(res, 200, {
+        id: skin.id,
+        skin: { ...skin, ...skin.details, tags: skin.tags.join(', ') }
+    });
+}));
+
+app.post('/skins/:id/edit', requireLogin, wrap(async (req, res) => {
+    const found = await findForPage(req, res);
+    if (!found) return;
+
+    const { errors, value } = validateSkin(formToSkin(req.body));
+    if (errors.length) return renderSkinForm(res, 400, { id: found.id, skin: req.body, errors });
+
+    await Skin.update(found.id, value);
+    res.redirect('/skins');
+}));
+
+// DELETE (confirmation page, then POST)
+app.get('/skins/:id/delete', requireLogin, wrap(async (req, res) => {
+    const skin = await findForPage(req, res);
+    if (!skin) return;
+    res.render('delete', { title: 'Delete Skin', skin });
+}));
+
+app.post('/skins/:id/delete', requireLogin, wrap(async (req, res) => {
+    const skin = await findForPage(req, res);
+    if (!skin) return;
+    await Skin.remove(skin.id);
+    res.redirect('/skins');
+}));
+
 // ---------- JSON API routes ----------
+app.post('/api/login', wrap(async (req, res) => {
+    const { username, password } = req.body || {};
+    const user = await User.verify(username, password);
+    if (!user) return res.status(401).json({ success: false, message: 'Wrong username or password.' });
+    await startSession(req, user);
+    res.json({ success: true, message: 'Logged in' });
+}));
+
+app.post('/api/logout', wrap(async (req, res) => {
+    await endSession(req);
+    res.clearCookie('connect.sid');
+    res.json({ success: true, message: 'Logged out' });
+}));
+
 // READ all
 app.get('/api/skins', wrap(async (req, res) => {
     const skins = await Skin.getAll();
@@ -156,7 +241,7 @@ app.get('/api/skins/:id', wrap(async (req, res) => {
 }));
 
 // CREATE
-app.post('/api/skins', wrap(async (req, res) => {
+app.post('/api/skins', requireLogin, wrap(async (req, res) => {
     const { errors, value } = validateSkin(req.body);
     if (errors.length) return res.status(400).json({ success: false, message: 'Validation failed', errors });
 
@@ -165,7 +250,7 @@ app.post('/api/skins', wrap(async (req, res) => {
 }));
 
 // UPDATE (replaces the skin's fields; send all required fields)
-app.put('/api/skins/:id', wrap(async (req, res) => {
+app.put('/api/skins/:id', requireLogin, wrap(async (req, res) => {
     const id = parseId(req.params.id);
     if (!id) return res.status(400).json({ success: false, message: 'Skin id must be a positive whole number.' });
 
@@ -178,7 +263,7 @@ app.put('/api/skins/:id', wrap(async (req, res) => {
 }));
 
 // DELETE
-app.delete('/api/skins/:id', wrap(async (req, res) => {
+app.delete('/api/skins/:id', requireLogin, wrap(async (req, res) => {
     const id = parseId(req.params.id);
     if (!id) return res.status(400).json({ success: false, message: 'Skin id must be a positive whole number.' });
 
@@ -204,18 +289,23 @@ app.use((err, req, res, next) => {
     if (req.path.startsWith('/api/')) {
         return res.status(500).json({ success: false, message: 'Server error' });
     }
-    res.status(500).send('Something went wrong on the server.');
+    res.locals.user = res.locals.user || null; // the error may happen before the session loads
+    res.locals.path = req.path;
+    errorPage(res, 500, 'Something went wrong on the server.');
 });
 
-// Check the Neon connection first, then start the server
-sequelize.authenticate()
-    .then(() => {
-        console.log('Connected to Neon PostgreSQL (Sequelize)');
-        app.listen(PORT, () => {
-            console.log(`Server is running at http://localhost:${PORT}`);
+// Run directly ("npm start", Render): check the database, then listen.
+// Loaded by Vercel: it only needs the exported app.
+if (require.main === module) {
+    sequelize.authenticate()
+        .then(() => {
+            console.log('Connected to Neon PostgreSQL (Sequelize)');
+            app.listen(PORT, () => console.log(`Server is running at http://localhost:${PORT}`));
+        })
+        .catch(err => {
+            console.error('Could not connect to the database:', err.message);
+            process.exit(1);
         });
-    })
-    .catch(err => {
-        console.error('Could not connect to the database:', err.message);
-        process.exit(1);
-    });
+}
+
+module.exports = app;

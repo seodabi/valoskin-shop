@@ -23,30 +23,34 @@ An Express.js backend for browsing, searching and managing Valorant weapon skins
 
 ## Folder Structure
 ```
-valoskin-shop-backend/
-├── data/skins.json
-├── models/Skin.js          (Sequelize model)
-├── models/skinModel.js     (database functions used by the routes)
-├── sql/schema.sql
-├── db.js
-├── .env.example
-├── postman/ValoSkin-Part2.postman_collection.json
+├── data/skins.json          (only used by the one-time import)
+├── lib/                     (validation, prices, requireLogin)
+├── models/                  (Skin, User, database functions)
+├── sql/                     (schema.sql, auth.sql)
+├── scripts/                 (buildDataset, importSkins, setupDb)
+├── views/ and views/partials/
 ├── public/css/style.css
-├── scripts/buildDataset.js
-├── views/ (index.ejs, skins.ejs, search.ejs, 404.ejs)
-├── package.json
-├── server.js
-└── README.md
+├── postman/ValoSkin-Part3.postman_collection.json
+├── db.js
+└── server.js
 ```
+
+## Deployment
+- **Live URL:** https://valoskin-shop.onrender.com
+- Environment variables needed on the host: `DATABASE_URL`, `SESSION_SECRET`.
 
 ## How to Run
 1. `npm install`
-2. Copy `.env.example` to `.env` and paste your Neon connection string as `DATABASE_URL`.
-3. `npm run import-data` (once, to fill the database)
-4. `npm start`
-5. Open `http://localhost:3000`
+2. Copy `.env.example` to `.env` and fill in the four values.
+3. `npm run setup-db` (adds prices, login tables and the admin user; keeps existing skins)
+4. `npm start` and open `http://localhost:3000`
 
-To rebuild `data/skins.json` from the Valorant API (optional): `npm run build-data`, then `npm run import-data` again.
+`npm run import-data` is only for filling an empty database. It deletes all skins before importing.
+
+## Login and Prices
+- Browsing and search are public. Creating, updating and deleting require a login.
+- Passwords are stored as bcrypt hashes. Sessions are stored in PostgreSQL.
+- Prices are in VP and default by category (`lib/pricing.js`): Sidearm 875, SMG/Shotgun/Heavy 1275, Rifle/Sniper 1775, Melee 3550.
 
 ## Routes
 
@@ -54,7 +58,13 @@ To rebuild `data/skins.json` from the Valorant API (optional): `npm run build-da
 | Method | Route | Description |
 |---|---|---|
 | GET | `/` | Home page |
-| GET | `/skins` | Catalog of all skins |
+| GET | `/skins` | Catalog; optional `?category=` and `?tier=` filters |
+| GET, POST | `/login` | Log in |
+| POST | `/logout` | Log out |
+| GET | `/skins/new` | Create form (login) |
+| POST | `/skins` | Insert from form (login) |
+| GET, POST | `/skins/:id/edit` | Edit form (login) |
+| GET, POST | `/skins/:id/delete` | Delete confirmation (login) |
 | GET | `/search` | Search form |
 | POST | `/search` | Processes the form using `req.body.keyword`. Validates the keyword (required, 2-50 characters). Shows results or a "no skins found" message. Invalid input returns status 400 with an error message. |
 
@@ -64,15 +74,14 @@ To rebuild `data/skins.json` from the Valorant API (optional): `npm run build-da
 | GET | `/api/skins` | All skins |
 | GET | `/api/skins/:id` | One skin by numeric id. Invalid id returns 400, unknown id returns 404 `{ success: false, message: "Skin not found" }` |
 | GET | `/api/search?keyword=value` | Searches name, weapon, collection, tier, category and tags. Missing/invalid keyword returns 400. No matches returns 200 with `count: 0` and a message. |
-
-| POST | `/api/skins` | Creates a skin. Required: `name`, `weapon`, `category`, `tier` (Select, Deluxe, Premium, Exclusive or Ultra), `collection`. Optional: `image`, `details.chromasCount`, `details.levelsCount`, `tags`. Returns 201, or 400 with a list of errors. |
-| PUT | `/api/skins/:id` | Updates a skin (same body and validation as POST). Returns 404 if the id does not exist. |
-| DELETE | `/api/skins/:id` | Deletes a skin. Returns 404 if the id does not exist. |
+| POST | `/api/login`, `/api/logout` | Log in / out with a JSON body |
+| POST | `/api/skins` | Login required. Creates a skin. Required: `name`, `weapon`, `category`, `tier` (Select, Deluxe, Premium, Exclusive or Ultra), `collection`. Optional: `price`, `image`, `details.chromasCount`, `details.levelsCount`, `tags`. Returns 201, or 400 with a list of errors. |
+| PUT | `/api/skins/:id` | Updates a skin (same body and validation as POST; login required). Returns 404 if the id does not exist. |
+| DELETE | `/api/skins/:id` | Login required. Deletes a skin. Returns 404 if the id does not exist. |
 
 Unknown routes return a 404 page (HTML) or a 404 JSON message (`/api/...`).
 
-## Testing with Postman (all routes, including CRUD)
-1. Start the server with `npm start`.
-2. In Postman, choose Import and select `postman/ValoSkin-Part2.postman_collection.json`.
-3. The collection uses a `baseUrl` variable (`http://localhost:3000`). Run the whole collection with the Collection Runner. Every request has test scripts that check the status code and response. Run folder 3 (CRUD) in order: it creates a skin, updates it, then deletes it, so the database ends up unchanged.
-
+## Testing with Postman
+1. Import `postman/ValoSkin-Part3.postman_collection.json`.
+2. In the collection variables set `baseUrl`, `adminUsername` and `adminPassword` (do not commit the password).
+3. Run the collection in order. The CRUD folder logs in, creates, updates and deletes a test skin, then logs out.

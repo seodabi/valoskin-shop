@@ -1,0 +1,8 @@
+<%- include('partials/header') %>
+<h2>Delete "<%= skin.name %>"?</h2>
+<p>This cannot be undone.</p>
+<form action="/skins/<%= skin.id %>/delete" method="POST" class="stack-form">
+    <button type="submit" class="btn btn-danger">Yes, delete it</button>
+    <a href="/skins">Cancel</a>
+</form>
+<%- include('partials/footer') %>

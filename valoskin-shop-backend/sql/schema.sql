@@ -6,6 +6,7 @@ CREATE TABLE IF NOT EXISTS skins (
     weapon        TEXT NOT NULL,
     category      TEXT NOT NULL,
     tier          TEXT NOT NULL,
+    price         INTEGER NOT NULL DEFAULT 0 CHECK (price >= 0),
     collection    TEXT NOT NULL,
     image         TEXT NOT NULL DEFAULT '',
     chromas_count INTEGER NOT NULL DEFAULT 0 CHECK (chromas_count >= 0),

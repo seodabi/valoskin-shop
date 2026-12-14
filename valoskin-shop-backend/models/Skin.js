@@ -9,6 +9,7 @@ const Skin = sequelize.define('Skin', {
     weapon: { type: DataTypes.TEXT, allowNull: false },
     category: { type: DataTypes.TEXT, allowNull: false },
     tier: { type: DataTypes.TEXT, allowNull: false },
+    price: { type: DataTypes.INTEGER, allowNull: false, defaultValue: 0 },
     collection: { type: DataTypes.TEXT, allowNull: false },
     image: { type: DataTypes.TEXT, allowNull: false, defaultValue: '' },
     chromasCount: { type: DataTypes.INTEGER, allowNull: false, defaultValue: 0, field: 'chromas_count' },

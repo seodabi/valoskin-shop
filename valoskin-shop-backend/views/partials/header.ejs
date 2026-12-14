@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">VALOSKIN SHOP</div>
+        <nav>
+            <a href="/" class="<%= path === '/' ? 'active' : '' %>">Home</a>
+            <a href="/skins" class="<%= path === '/skins' ? 'active' : '' %>">Catalog</a>
+            <a href="/search" class="<%= path === '/search' ? 'active' : '' %>">Search</a>
+            <a href="/api/skins">API Skins</a>
+            <% if (user) { %>
+                <a href="/skins/new">Add Skin</a>
+                <form action="/logout" method="POST" class="logout-form">
+                    <button type="submit">Log out (<%= user.username %>)</button>
+                </form>
+            <% } else { %>
+                <a href="/login" class="<%= path === '/login' ? 'active' : '' %>">Log in</a>
+            <% } %>
+        </nav>
+    </header>
+    <main class="container">

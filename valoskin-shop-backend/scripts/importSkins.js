@@ -6,6 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const sequelize = require('../db');
 const Skin = require('../models/Skin');
+const { PRICES } = require('../lib/pricing');
 
 async function main() {
     if (!process.env.DATABASE_URL) {
@@ -21,6 +22,7 @@ async function main() {
         weapon: s.weapon,
         category: s.category,
         tier: s.tier,
+        price: PRICES[s.category] || 0,
         collection: s.collection,
         image: s.image,
         chromasCount: (s.details && s.details.chromasCount) || 0,
@@ -31,6 +33,7 @@ async function main() {
     await sequelize.authenticate();
     await sequelize.transaction(async (t) => {
         await sequelize.query(schema, { transaction: t });                           // create table if needed
+        await sequelize.query('ALTER TABLE skins ADD COLUMN IF NOT EXISTS price INTEGER NOT NULL DEFAULT 0 CHECK (price >= 0)', { transaction: t });
         await sequelize.query('TRUNCATE skins RESTART IDENTITY', { transaction: t }); // start clean
         await Skin.bulkCreate(rows, { transaction: t });
     });
