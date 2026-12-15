@@ -11,6 +11,7 @@ const User = require('./models/User');
 const { PRICES, CATEGORIES } = require('./lib/pricing');
 const { TIERS, validateKeyword, parseId, validateSkin, formToSkin, match } = require('./lib/validation');
 const { requireLogin } = require('./lib/auth');
+const helmet = require('helmet');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -24,7 +25,17 @@ if (!process.env.SESSION_SECRET) {
 app.engine('ejs', require('ejs').__express); // explicit require so Vercel includes EJS
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
-app.set('trust proxy', 1);                   // Vercel/Render sit in front of the app (needed for secure cookies)
+app.set('trust proxy', 1);  
+  app.use(helmet({
+  contentSecurityPolicy: {
+    directives: {
+      defaultSrc: ["'self'"],
+      imgSrc: ["'self'", "data:", "https://media.valorant-api.com"],
+      scriptSrc: ["'self'"],
+      styleSrc: ["'self'", "'unsafe-inline'"]
+    }
+  }
+}));               // Vercel/Render sit in front of the app (needed for secure cookies)
 app.use(express.static(path.join(__dirname, 'public')));
 app.use(express.urlencoded({ extended: true })); // HTML form posts -> req.body
 app.use(express.json());                         // JSON bodies (Postman)
